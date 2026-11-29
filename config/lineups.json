@@ -3,7 +3,7 @@
   "source": "Fantasy Football Pundit",
   "source_url": "https://www.fantasyfootballpundit.com/fantasy-premier-league-team-news/",
   "captured": "2026-11-29",
-  "captured_at": "2026-11-29T06:56:13.892Z",
+  "captured_at": "2026-11-29T18:27:09.428Z",
   "official": false,
   "confidence": 0.75,
   "confidence_note": "Named players receive 100% predicted start probability. Every non-named player receives 0% predicted start probability and 0 effective xPTS across the currently available GW1-GW8 window. Raw imported xPTS remains available for audit.",
@@ -93,7 +93,7 @@
         "Gyökeres": 20
       },
       "doubts": [
-        "Raya"
+        "Rice"
       ],
       "banned": [],
       "source_formation": "4-2-3-1",
@@ -232,9 +232,7 @@
         "Adli": 10,
         "Rodríguez": 10
       },
-      "doubts": [
-        "Kroupi.Jr"
-      ],
+      "doubts": [],
       "banned": [],
       "source_formation": "4-2-3-1",
       "derived_formation": "4-2-3-1"
@@ -373,7 +371,8 @@
         "Georginio": 50
       },
       "doubts": [
-        "Boscagli"
+        "Dunk",
+        "Vuskovic"
       ],
       "banned": [],
       "source_formation": "4-2-3-1",
@@ -1003,8 +1002,7 @@
         "Munoz": 30
       },
       "doubts": [
-        "Gravenberch",
-        "Munoz"
+        "Gravenberch"
       ],
       "banned": [],
       "source_formation": "4-2-3-1",
@@ -1215,7 +1213,8 @@
         "Elanga": 30
       },
       "doubts": [
-        "Hall"
+        "Steur",
+        "Fernandez-Pardo"
       ],
       "banned": [],
       "source_formation": "4-2-3-1",
@@ -1352,9 +1351,7 @@
         "N.Angulo": 50,
         "Fofana": 20
       },
-      "doubts": [
-        "Methalie"
-      ],
+      "doubts": [],
       "banned": [],
       "source_formation": "4-2-3-1",
       "derived_formation": "4-2-3-1"
