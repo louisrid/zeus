@@ -2,13 +2,13 @@
   "note": "Predicted line-ups scraped from Fantasy Football Pundit. Rows run back to front: goalkeeper, defenders, midfielders, forwards. Rows are grouped by our own position for each player, not by the source's pitch drawing, because the renderer lays out by position.",
   "source": "Fantasy Football Pundit",
   "source_url": "https://www.fantasyfootballpundit.com/fantasy-premier-league-team-news/",
-  "captured": "2026-11-29",
-  "captured_at": "2026-11-29T18:27:09.428Z",
+  "captured": "2026-11-30",
+  "captured_at": "2026-11-30T18:27:07.358Z",
   "official": false,
   "confidence": 0.75,
   "confidence_note": "Named players receive 100% predicted start probability. Every non-named player receives 0% predicted start probability and 0 effective xPTS across the currently available GW1-GW8 window. Raw imported xPTS remains available for audit.",
-  "gameweek": 12,
-  "deadline_utc": "2026-11-27T18:30:00Z",
+  "gameweek": 13,
+  "deadline_utc": "2026-12-01T18:30:00Z",
   "orientation": "team_left_to_right",
   "_orientation_note": "Each row reads from the team's own left to the team's own right, which is the convention the pitch component renders against. The source draws the goalkeeper at the top of the frame, so its DOM order is mirrored and every row is reversed on capture. To verify: a recognised left back must open a back line and a recognised right back must close it.",
   "resolution": {
@@ -27,9 +27,9 @@
     {
       "club": "Arsenal",
       "short": "ARS",
-      "fixture": "Man City (H)",
-      "gw": 12,
-      "updated": "27 November 2026",
+      "fixture": "Brentford (A)",
+      "gw": 13,
+      "updated": "30 November 2026",
       "formation": "4-2-3-1",
       "rows": [
         [
@@ -67,30 +67,27 @@
         "Madueke": 16,
         "Havertz": 26
       },
-      "out": [
-        "Saka"
-      ],
+      "out": [],
       "chances": {
-        "Raya": 50,
-        "J.Timber": 70,
-        "Calafiori": 80,
-        "Gabriel": 90,
-        "Konsa": 60,
-        "Bruno G.": 80,
-        "Rice": 80,
+        "Raya": 95,
+        "J.Timber": 60,
+        "Calafiori": 60,
+        "Gabriel": 80,
+        "Konsa": 70,
+        "Bruno G.": 70,
+        "Rice": 60,
         "Ødegaard": 80,
         "Madueke": 80,
-        "Eze": 60,
-        "Havertz": 80,
-        "Arrizabalaga": 50,
-        "White": 30,
-        "Hincapie": 20,
-        "Lewis-Skelly": 30,
-        "Saliba": 50,
-        "Merino": 30,
-        "Saka": 20,
-        "Tzolis": 40,
-        "Gyökeres": 20
+        "Eze": 50,
+        "Havertz": 60,
+        "White": 40,
+        "Hincapie": 40,
+        "Mosquera": 20,
+        "Saliba": 20,
+        "Lewis-Skelly": 60,
+        "Merino": 60,
+        "Tzolis": 50,
+        "Gyökeres": 40
       },
       "doubts": [
         "Rice"
@@ -102,9 +99,9 @@
     {
       "club": "Aston Villa",
       "short": "AVL",
-      "fixture": "Ipswich (A)",
-      "gw": 12,
-      "updated": "27 November 2026",
+      "fixture": "Everton (H)",
+      "gw": 13,
+      "updated": "30 November 2026",
       "formation": "4-2-3-1",
       "rows": [
         [
@@ -114,7 +111,7 @@
           "Maatsen",
           "Pau",
           "Lindelöf",
-          "Wan-Bissaka"
+          "Cash"
         ],
         [
           "Kamara",
@@ -134,7 +131,7 @@
         "Maatsen": 36,
         "Pau": 34,
         "Lindelöf": 37,
-        "Wan-Bissaka": 611,
+        "Cash": 32,
         "Kamara": 47,
         "Goretzka": 618,
         "Manzambi": 53,
@@ -145,24 +142,24 @@
       "out": [],
       "chances": {
         "Suzuki": 95,
-        "Wan-Bissaka": 60,
-        "Maatsen": 90,
-        "Pau": 80,
-        "Lindelöf": 70,
-        "Kamara": 90,
+        "Cash": 60,
+        "Maatsen": 80,
+        "Pau": 70,
+        "Lindelöf": 80,
+        "Kamara": 80,
         "Goretzka": 60,
-        "McGinn": 90,
-        "Alysson": 70,
-        "Manzambi": 80,
-        "N.Jackson": 90,
-        "Cash": 50,
-        "Harwood-Bellis": 40,
-        "Mings": 10,
-        "Gomes": 30,
-        "Barkley": 30,
-        "Buendía": 30,
-        "Mbaye": 20,
-        "Madjo": 10
+        "McGinn": 80,
+        "Alysson": 60,
+        "Manzambi": 70,
+        "N.Jackson": 80,
+        "Wan-Bissaka": 30,
+        "Harwood-Bellis": 50,
+        "Mings": 30,
+        "Gomes": 50,
+        "Barkley": 20,
+        "Buendía": 40,
+        "Mbaye": 30,
+        "Madjo": 20
       },
       "doubts": [],
       "banned": [],
@@ -172,9 +169,9 @@
     {
       "club": "Bournemouth",
       "short": "BOU",
-      "fixture": "Fulham (A)",
-      "gw": 12,
-      "updated": "24 November 2026",
+      "fixture": "Brighton (H)",
+      "gw": 13,
+      "updated": "30 November 2026",
       "formation": "4-2-3-1",
       "rows": [
         [
@@ -188,11 +185,11 @@
         ],
         [
           "Adams",
-          "Christie"
+          "Scott"
         ],
         [
           "Tavernier",
-          "Kluivert",
+          "Kroupi.Jr",
           "Rayan"
         ],
         [
@@ -206,9 +203,9 @@
         "Hill": 60,
         "Smith": 64,
         "Adams": 73,
-        "Christie": 75,
+        "Scott": 69,
         "Tavernier": 68,
-        "Kluivert": 70,
+        "Kroupi.Jr": 78,
         "Rayan": 67,
         "Evanilson": 79
       },
@@ -219,18 +216,18 @@
         "Truffert": 90,
         "Silva": 90,
         "Hill": 90,
-        "Adams": 90,
-        "Christie": 60,
-        "Kluivert": 70,
-        "Rayan": 90,
-        "Tavernier": 90,
-        "Evanilson": 90,
+        "Adams": 80,
+        "Scott": 60,
+        "Kroupi.Jr": 80,
+        "Rayan": 80,
+        "Tavernier": 80,
+        "Evanilson": 80,
         "Diakité": 20,
-        "Cook": 30,
-        "Scott": 40,
-        "Kroupi.Jr": 50,
+        "Cook": 50,
+        "Christie": 60,
+        "Brooks": 30,
         "Adli": 10,
-        "Rodríguez": 10
+        "Rodríguez": 20
       },
       "doubts": [],
       "banned": [],
@@ -240,9 +237,9 @@
     {
       "club": "Brentford",
       "short": "BRE",
-      "fixture": "Man Utd (A)",
-      "gw": 12,
-      "updated": "26 November 2026",
+      "fixture": "Arsenal (H)",
+      "gw": 13,
+      "updated": "30 November 2026",
       "formation": "4-2-3-1",
       "rows": [
         [
@@ -255,11 +252,11 @@
           "Kayode"
         ],
         [
-          "Yarmoliuk",
+          "M.Sangaré",
           "Janelt"
         ],
         [
-          "Schade",
+          "Anthony",
           "Jensen",
           "O.Dango"
         ],
@@ -273,9 +270,9 @@
         "Van den Berg": 85,
         "Ajer": 87,
         "Kayode": 88,
-        "Yarmoliuk": 102,
+        "M.Sangaré": 565,
         "Janelt": 98,
-        "Schade": 94,
+        "Anthony": 105,
         "Jensen": 97,
         "O.Dango": 95,
         "Wilson": 108
@@ -283,25 +280,26 @@
       "out": [],
       "chances": {
         "Kelleher": 95,
-        "Kayode": 90,
+        "Kayode": 80,
         "Lewis-Potter": 90,
         "Van den Berg": 90,
         "Ajer": 90,
-        "Yarmoliuk": 60,
-        "Janelt": 90,
-        "Jensen": 60,
-        "O.Dango": 70,
-        "Schade": 70,
-        "Wilson": 70,
-        "Diouf": 20,
-        "Schuster": 20,
         "M.Sangaré": 60,
+        "Janelt": 80,
+        "Jensen": 60,
+        "O.Dango": 80,
+        "Anthony": 80,
+        "Wilson": 60,
+        "Diouf": 20,
+        "Schuster": 40,
+        "Yarmoliuk": 40,
         "Damsgaard": 60,
-        "Anthony": 60
+        "Schade": 60,
+        "Carvalho": 10
       },
       "doubts": [
-        "Yarmoliuk",
-        "Wilson"
+        "Wilson",
+        "Yarmoliuk"
       ],
       "banned": [],
       "source_formation": "4-2-3-1",
@@ -310,19 +308,19 @@
     {
       "club": "Brighton",
       "short": "BHA",
-      "fixture": "Newcastle (H)",
-      "gw": 12,
-      "updated": "27 November 2026",
+      "fixture": "Bournemouth (A)",
+      "gw": 13,
+      "updated": "30 November 2026",
       "formation": "4-2-3-1",
       "rows": [
         [
           "Verbruggen"
         ],
         [
-          "Boscagli",
-          "Dunk",
-          "Vuskovic",
-          "F.Kadıoğlu"
+          "Costinha",
+          "F.Kadıoğlu",
+          "Struijk",
+          "Svoboda"
         ],
         [
           "Andrés",
@@ -339,10 +337,10 @@
       ],
       "ids": {
         "Verbruggen": 109,
-        "Boscagli": 114,
-        "Dunk": 116,
-        "Vuskovic": 504,
+        "Costinha": 119,
         "F.Kadıoğlu": 113,
+        "Struijk": 328,
+        "Svoboda": 120,
         "Andrés": 639,
         "Groß": 124,
         "De Cuyper": 115,
@@ -353,26 +351,28 @@
       "out": [],
       "chances": {
         "Verbruggen": 95,
-        "F.Kadıoğlu": 70,
-        "Boscagli": 70,
-        "Dunk": 90,
-        "Vuskovic": 90,
-        "Andrés": 90,
+        "Costinha": 70,
+        "F.Kadıoğlu": 80,
+        "Struijk": 60,
+        "Svoboda": 60,
+        "Andrés": 80,
         "Groß": 90,
-        "Ayari": 90,
-        "Gomez": 90,
-        "De Cuyper": 80,
-        "Kostoulas": 50,
+        "Ayari": 70,
+        "Gomez": 70,
+        "De Cuyper": 70,
+        "Kostoulas": 60,
         "Wieffer": 40,
-        "Struijk": 20,
-        "Hinshelwood": 40,
-        "Minteh": 30,
-        "Osman": 10,
-        "Georginio": 50
+        "Vuskovic": 40,
+        "Dunk": 40,
+        "Hinshelwood": 60,
+        "Minteh": 50,
+        "Osman": 20,
+        "Georginio": 40
       },
       "doubts": [
-        "Dunk",
-        "Vuskovic"
+        "Wieffer",
+        "Vuskovic",
+        "Dunk"
       ],
       "banned": [],
       "source_formation": "4-2-3-1",
@@ -381,9 +381,9 @@
     {
       "club": "Chelsea",
       "short": "CHE",
-      "fixture": "Nottingham Forest (A)",
-      "gw": 12,
-      "updated": "26 November 2026",
+      "fixture": "Crystal Palace (H)",
+      "gw": 13,
+      "updated": "30 November 2026",
       "formation": "4-2-3-1",
       "rows": [
         [
@@ -425,22 +425,22 @@
       "chances": {
         "Martinez": 90,
         "Palestra": 50,
-        "Chavarria": 80,
-        "Colwill": 80,
-        "Fofana": 70,
+        "Chavarria": 70,
+        "Colwill": 70,
+        "Fofana": 60,
         "Caicedo": 70,
         "Lavia": 70,
-        "Palmer": 90,
+        "Palmer": 80,
         "Neto": 60,
-        "Rogers": 90,
+        "Rogers": 80,
         "Emegha": 60,
         "Penders": 10,
         "Acheampong": 50,
-        "Barco": 30,
-        "Gusto": 30,
-        "Henderson": 60,
-        "Estêvão": 50,
-        "Quenda": 20,
+        "Barco": 40,
+        "Gusto": 40,
+        "Henderson": 70,
+        "Estêvão": 60,
+        "Quenda": 30,
         "Welbeck": 40
       },
       "doubts": [],
@@ -451,9 +451,9 @@
     {
       "club": "Coventry",
       "short": "COV",
-      "fixture": "Leeds (A)",
-      "gw": 12,
-      "updated": "26 November 2026",
+      "fixture": "Ipswich (H)",
+      "gw": 13,
+      "updated": "30 November 2026",
       "formation": "4-2-3-1",
       "rows": [
         [
@@ -495,19 +495,19 @@
       "chances": {
         "Rushworth": 95,
         "van Ewijk": 90,
-        "Mfuni": 80,
+        "Mfuni": 70,
         "Pinnock": 90,
-        "Thomas": 70,
-        "Grimes": 70,
-        "Torp": 80,
+        "Thomas": 80,
+        "Grimes": 60,
+        "Torp": 60,
         "Rudoni": 90,
         "Sakamoto": 80,
-        "Gboho": 70,
+        "Gboho": 60,
         "Cherif": 80,
         "Dasilva": 60,
-        "Onyeka": 10,
+        "Onyeka": 30,
         "Yirenkyi": 40,
-        "Hamer": 10,
+        "Hamer": 30,
         "Mason-Clark": 20,
         "Thomas-Asante": 50,
         "Simms": 10
@@ -522,9 +522,9 @@
     {
       "club": "Crystal Palace",
       "short": "CRY",
-      "fixture": "Hull (H)",
-      "gw": 12,
-      "updated": "24 November 2026",
+      "fixture": "Chelsea (A)",
+      "gw": 13,
+      "updated": "30 November 2026",
       "formation": "4-2-3-1",
       "rows": [
         [
@@ -533,7 +533,7 @@
         [
           "Mitchell",
           "Richards",
-          "Disasi",
+          "Canvot",
           "Khalaili"
         ],
         [
@@ -553,7 +553,7 @@
         "Henderson": 198,
         "Mitchell": 204,
         "Richards": 202,
-        "Disasi": 153,
+        "Canvot": 203,
         "Khalaili": 588,
         "Wharton": 210,
         "Timber": 644,
@@ -565,24 +565,25 @@
       "out": [],
       "chances": {
         "Henderson": 90,
-        "Khalaili": 60,
+        "Khalaili": 50,
         "Mitchell": 80,
-        "Richards": 80,
-        "Disasi": 90,
+        "Richards": 90,
+        "Canvot": 70,
         "Wharton": 90,
-        "Timber": 90,
+        "Timber": 70,
         "Kamada": 90,
-        "Guessand": 70,
-        "McNeil": 70,
-        "Strand Larsen": 80,
+        "Guessand": 60,
+        "McNeil": 60,
+        "Strand Larsen": 60,
         "Benitez": 10,
-        "Mingueza": 40,
+        "Mingueza": 50,
         "Chilwell": 20,
-        "Canvot": 40,
-        "Ahanor": 20,
-        "Lerma": 30,
-        "Osorio": 30,
-        "Nketiah": 20
+        "Ahanor": 30,
+        "Lerma": 50,
+        "Osorio": 20,
+        "Yeremy": 50,
+        "Nketiah": 20,
+        "Mateta": 40
       },
       "doubts": [],
       "banned": [],
@@ -592,9 +593,9 @@
     {
       "club": "Everton",
       "short": "EVE",
-      "fixture": "Liverpool (H)",
-      "gw": 12,
-      "updated": "25 November 2026",
+      "fixture": "Aston Villa (A)",
+      "gw": 13,
+      "updated": "30 November 2026",
       "formation": "4-2-3-1",
       "rows": [
         [
@@ -639,18 +640,19 @@
         "Mykolenko": 90,
         "Branthwaite": 90,
         "Keane": 70,
-        "Armstrong": 90,
-        "Garner": 90,
-        "Dewsbury-Hall": 90,
-        "Röhl": 70,
-        "George": 80,
+        "Armstrong": 80,
+        "Garner": 80,
+        "Dewsbury-Hall": 80,
+        "Röhl": 60,
+        "George": 70,
         "Barry": 90,
-        "Maitland-Niles": 10,
-        "Nørgaard": 10,
-        "Hackney": 30,
-        "Dibling": 50,
+        "Maitland-Niles": 20,
+        "Nørgaard": 20,
+        "Hackney": 40,
+        "Alcaraz": 10,
+        "Dibling": 40,
         "Johnson": 40,
-        "Grealish": 30
+        "Grealish": 50
       },
       "doubts": [],
       "banned": [],
@@ -660,9 +662,9 @@
     {
       "club": "Fulham",
       "short": "FUL",
-      "fixture": "Bournemouth (H)",
-      "gw": 12,
-      "updated": "25 November 2026",
+      "fixture": "Tottenham (A)",
+      "gw": 13,
+      "updated": "30 November 2026",
       "formation": "4-2-3-1",
       "rows": [
         [
@@ -681,7 +683,7 @@
         [
           "Iwobi",
           "King",
-          "Bobb"
+          "Gonzalo"
         ],
         [
           "Muniz"
@@ -697,35 +699,30 @@
         "Charles": 580,
         "Iwobi": 261,
         "King": 268,
-        "Bobb": 264,
+        "Gonzalo": 569,
         "Muniz": 271
       },
-      "out": [
-        "Andersen"
-      ],
+      "out": [],
       "chances": {
         "Leno": 95,
         "Tete": 50,
-        "Robinson": 50,
+        "Robinson": 60,
         "Bassey": 90,
         "Affengruber": 90,
-        "Berge": 90,
-        "Charles": 90,
+        "Berge": 80,
+        "Charles": 80,
         "King": 80,
-        "Bobb": 90,
-        "Iwobi": 90,
+        "Gonzalo": 80,
+        "Iwobi": 80,
         "Muniz": 60,
         "Castagne": 50,
-        "Sessegnon": 50,
-        "Andersen": 20,
-        "Larsson": 20,
-        "Cairney": 20,
-        "Palacios": 20,
-        "Gonzalo": 40
+        "Sessegnon": 60,
+        "J.Cuenca": 20,
+        "Larsson": 40,
+        "Cairney": 30,
+        "Palacios": 50
       },
-      "doubts": [
-        "Bobb"
-      ],
+      "doubts": [],
       "banned": [],
       "source_formation": "4-2-3-1",
       "derived_formation": "4-2-3-1"
@@ -733,9 +730,9 @@
     {
       "club": "Hull",
       "short": "HUL",
-      "fixture": "Crystal Palace (A)",
-      "gw": 12,
-      "updated": "25 November 2026",
+      "fixture": "Nottingham Forest (H)",
+      "gw": 13,
+      "updated": "30 November 2026",
       "formation": "4-2-3-1",
       "rows": [
         [
@@ -752,7 +749,7 @@
           "Slater"
         ],
         [
-          "Cho",
+          "Thomas",
           "Crooks",
           "Belloumi"
         ],
@@ -768,7 +765,7 @@
         "Coyle": 280,
         "Gourna-Douath": 589,
         "Slater": 290,
-        "Cho": 617,
+        "Thomas": 642,
         "Crooks": 289,
         "Belloumi": 286,
         "McBurnie": 295
@@ -776,24 +773,28 @@
       "out": [],
       "chances": {
         "Tzolakis": 95,
-        "Coyle": 90,
+        "Coyle": 60,
         "Stroud": 80,
         "Mendy": 90,
         "Ajayi": 90,
-        "Gourna-Douath": 70,
-        "Slater": 90,
-        "Crooks": 90,
-        "Belloumi": 90,
-        "Cho": 50,
+        "Gourna-Douath": 60,
+        "Slater": 80,
+        "Crooks": 70,
+        "Belloumi": 80,
+        "Thomas": 60,
         "McBurnie": 90,
         "Giles": 50,
-        "Norton-Cuffy": 20,
+        "Norton-Cuffy": 50,
         "Herrington": 10,
-        "Egan": 40,
+        "Egan": 50,
+        "Mouzakitis": 20,
         "Hjertø-Dahl": 20,
-        "Thomas": 30
+        "Cho": 30,
+        "Ansah": 10
       },
-      "doubts": [],
+      "doubts": [
+        "Coyle"
+      ],
       "banned": [],
       "source_formation": "4-2-3-1",
       "derived_formation": "4-2-3-1"
@@ -801,9 +802,9 @@
     {
       "club": "Ipswich",
       "short": "IPS",
-      "fixture": "Aston Villa (H)",
-      "gw": 12,
-      "updated": "27 November 2026",
+      "fixture": "Coventry (A)",
+      "gw": 13,
+      "updated": "30 November 2026",
       "formation": "4-2-3-1",
       "rows": [
         [
@@ -813,7 +814,7 @@
           "Davis",
           "O'Shea",
           "Diop",
-          "Furlong"
+          "Ouattara"
         ],
         [
           "Florentino",
@@ -822,7 +823,7 @@
         [
           "Maeda",
           "Enciso",
-          "Ouattara"
+          "Fatawu"
         ],
         [
           "Emersonn"
@@ -833,33 +834,33 @@
         "Davis": 305,
         "O'Shea": 304,
         "Diop": 259,
-        "Furlong": 308,
+        "Ouattara": 592,
         "Florentino": 571,
         "Palacios": 619,
         "Maeda": 562,
         "Enciso": 591,
-        "Ouattara": 592,
+        "Fatawu": 315,
         "Emersonn": 316
       },
       "out": [],
       "chances": {
         "Walton": 90,
-        "Furlong": 60,
-        "Davis": 80,
-        "O'Shea": 90,
-        "Diop": 90,
-        "Florentino": 90,
-        "Palacios": 90,
-        "Enciso": 90,
-        "Ouattara": 80,
-        "Maeda": 70,
-        "Emersonn": 50,
+        "Ouattara": 70,
+        "Davis": 90,
+        "O'Shea": 80,
+        "Diop": 80,
+        "Florentino": 80,
+        "Palacios": 80,
+        "Enciso": 80,
+        "Fatawu": 70,
+        "Maeda": 60,
+        "Emersonn": 60,
         "Scherpen": 10,
-        "Greaves": 20,
-        "Lukić": 20,
-        "Fatawu": 40,
-        "Clarke": 40,
-        "Philogene": 20,
+        "Furlong": 40,
+        "Greaves": 40,
+        "Lukić": 40,
+        "Clarke": 50,
+        "Philogene": 30,
         "Akpom": 10,
         "Flemming": 40
       },
@@ -871,79 +872,78 @@
     {
       "club": "Leeds",
       "short": "LEE",
-      "fixture": "Coventry (H)",
-      "gw": 12,
-      "updated": "25 November 2026",
-      "formation": "3-3-2-2",
+      "fixture": "Man City (A)",
+      "gw": 13,
+      "updated": "30 November 2026",
+      "formation": "3-4-2-1",
       "rows": [
         [
           "Trafford"
         ],
         [
           "Muharemović",
-          "Elvedi",
-          "Justin"
+          "Rodon",
+          "Elvedi"
         ],
         [
           "Gudmundsson",
           "Ampadu",
-          "Bogle"
-        ],
-        [
           "Tanaka",
-          "Longstaff"
+          "Justin"
         ],
         [
           "Okafor",
+          "Longstaff"
+        ],
+        [
           "Calvert-Lewin"
         ]
       ],
       "ids": {
         "Trafford": 385,
         "Muharemović": 334,
+        "Rodon": 329,
         "Elvedi": 598,
-        "Justin": 332,
         "Gudmundsson": 331,
         "Ampadu": 338,
-        "Bogle": 330,
         "Tanaka": 345,
-        "Longstaff": 339,
+        "Justin": 332,
         "Okafor": 336,
+        "Longstaff": 339,
         "Calvert-Lewin": 346
       },
       "out": [],
       "chances": {
         "Trafford": 95,
-        "Bogle": 90,
+        "Justin": 90,
         "Gudmundsson": 90,
         "Muharemović": 90,
+        "Rodon": 60,
         "Elvedi": 90,
-        "Justin": 90,
         "Ampadu": 90,
         "Tanaka": 80,
         "Longstaff": 60,
-        "Okafor": 90,
+        "Okafor": 80,
         "Calvert-Lewin": 90,
+        "James": 40,
         "Bard": 10,
         "Bijol": 20,
-        "Rodon": 20,
-        "Aaronson": 10,
-        "Stach": 20,
-        "James": 10,
-        "Wilson": 30,
-        "Nmecha": 20
+        "Aaronson": 20,
+        "Stach": 40,
+        "Wilson": 40,
+        "Nmecha": 10
       },
       "doubts": [],
       "banned": [],
-      "source_formation": "3-3-2-2",
-      "derived_formation": "3-3-2-2"
+      "source_formation": "3-4-2-1",
+      "derived_formation": "3-4-2-1"
     },
     {
       "club": "Liverpool",
       "short": "LIV",
-      "fixture": "Everton (A)",
-      "gw": 12,
-      "updated": "26 November 2026",
+      "fixture": "Sunderland (H)",
+      "gw": 13,
+      "updated": "30 November 2026",
       "formation": "4-2-3-1",
       "rows": [
         [
@@ -984,22 +984,23 @@
       "out": [],
       "chances": {
         "A.Becker": 95,
-        "Araujo": 90,
-        "Kerkez": 80,
-        "Virgil": 90,
-        "Jacquet": 90,
+        "Araujo": 80,
+        "Kerkez": 60,
+        "Virgil": 80,
+        "Jacquet": 80,
         "Mac Allister": 80,
         "Szoboszlai": 80,
         "Wirtz": 90,
         "Barcola": 90,
         "Ngumoha": 80,
-        "Isak": 90,
-        "Frimpong": 20,
-        "Tsimikas": 20,
-        "Gomez": 10,
+        "Isak": 80,
+        "Frimpong": 40,
+        "Tsimikas": 40,
+        "Gomez": 20,
         "Gravenberch": 10,
         "Nyoni": 50,
-        "Munoz": 30
+        "Munoz": 30,
+        "Koumas": 10
       },
       "doubts": [
         "Gravenberch"
@@ -1011,9 +1012,9 @@
     {
       "club": "Man City",
       "short": "MCI",
-      "fixture": "Arsenal (A)",
-      "gw": 12,
-      "updated": "25 November 2026",
+      "fixture": "Leeds (H)",
+      "gw": 13,
+      "updated": "30 November 2026",
       "formation": "4-2-3-1",
       "rows": [
         [
@@ -1027,11 +1028,11 @@
         ],
         [
           "Anderson",
-          "Enzo"
+          "Bouaddi"
         ],
         [
           "Doku",
-          "Cherki",
+          "Enzo",
           "Ndiaye"
         ],
         [
@@ -1045,32 +1046,32 @@
         "Guéhi": 388,
         "Khusanov": 393,
         "Anderson": 481,
-        "Enzo": 155,
+        "Bouaddi": 616,
         "Doku": 400,
-        "Cherki": 399,
+        "Enzo": 155,
         "Ndiaye": 237,
         "Haaland": 411
       },
       "out": [],
       "chances": {
         "Donnarumma": 95,
-        "Khusanov": 50,
+        "Khusanov": 60,
         "Gvardiol": 70,
-        "Rúben": 90,
+        "Rúben": 70,
         "Guéhi": 70,
-        "Anderson": 90,
+        "Anderson": 80,
+        "Bouaddi": 60,
         "Enzo": 80,
-        "Cherki": 70,
-        "Ndiaye": 90,
-        "Doku": 90,
+        "Ndiaye": 80,
+        "Doku": 80,
         "Haaland": 90,
         "Matheus N.": 50,
-        "Lewis": 10,
-        "Aït-Nouri": 10,
+        "Lewis": 20,
         "O'Reilly": 50,
-        "Kovačić": 10,
-        "Bouaddi": 40,
-        "Foden": 40
+        "Kovačić": 20,
+        "Foden": 50,
+        "Cherki": 50,
+        "Allan": 20
       },
       "doubts": [],
       "banned": [],
@@ -1080,19 +1081,19 @@
     {
       "club": "Man Utd",
       "short": "MUN",
-      "fixture": "Brentford (H)",
-      "gw": 12,
-      "updated": "27 November 2026",
+      "fixture": "Newcastle (A)",
+      "gw": 13,
+      "updated": "30 November 2026",
       "formation": "4-2-3-1",
       "rows": [
         [
           "Lammens"
         ],
         [
-          "Dalot",
           "Martinez",
-          "Maguire",
-          "Mazraoui"
+          "Yoro",
+          "Dalot",
+          "Shaw"
         ],
         [
           "Tielemans",
@@ -1109,10 +1110,10 @@
       ],
       "ids": {
         "Lammens": 412,
-        "Dalot": 417,
         "Martinez": 419,
-        "Maguire": 418,
-        "Mazraoui": 422,
+        "Yoro": 420,
+        "Dalot": 417,
+        "Shaw": 423,
         "Tielemans": 43,
         "Mainoo": 432,
         "Dorgu": 415,
@@ -1123,23 +1124,22 @@
       "out": [],
       "chances": {
         "Lammens": 95,
-        "Mazraoui": 50,
         "Dalot": 70,
+        "Shaw": 50,
         "Martinez": 70,
-        "Maguire": 50,
+        "Yoro": 60,
         "Tielemans": 80,
         "Mainoo": 80,
-        "B.Fernandes": 70,
-        "Mbeumo": 90,
-        "Dorgu": 50,
-        "Cunha": 90,
-        "Shaw": 20,
-        "Heaven": 10,
-        "Yoro": 60,
-        "De Ligt": 60,
+        "B.Fernandes": 90,
+        "Mbeumo": 80,
+        "Dorgu": 60,
+        "Cunha": 80,
+        "Mazraoui": 50,
+        "Heaven": 20,
+        "De Ligt": 50,
         "Andrey Santos": 30,
         "Mount": 40,
-        "Amad": 40,
+        "Amad": 50,
         "Zirkzee": 40
       },
       "doubts": [],
@@ -1150,9 +1150,9 @@
     {
       "club": "Newcastle",
       "short": "NEW",
-      "fixture": "Brighton (A)",
-      "gw": 12,
-      "updated": "27 November 2026",
+      "fixture": "Man Utd (H)",
+      "gw": 13,
+      "updated": "30 November 2026",
       "formation": "4-2-3-1",
       "rows": [
         [
@@ -1162,11 +1162,11 @@
           "Hall",
           "Burn",
           "Thiaw",
-          "Dedić"
+          "Livramento"
         ],
         [
           "L.Miley",
-          "Steur"
+          "J.Ramsey"
         ],
         [
           "Barnes",
@@ -1182,9 +1182,9 @@
         "Hall": 449,
         "Burn": 448,
         "Thiaw": 445,
-        "Dedić": 593,
+        "Livramento": 450,
         "L.Miley": 459,
-        "Steur": 462,
+        "J.Ramsey": 456,
         "Barnes": 453,
         "Willock": 460,
         "J.Murphy": 457,
@@ -1193,24 +1193,24 @@
       "out": [],
       "chances": {
         "Horníček": 95,
-        "Dedić": 60,
-        "Hall": 70,
-        "Burn": 90,
-        "Thiaw": 90,
-        "L.Miley": 90,
-        "Steur": 50,
+        "Livramento": 60,
+        "Hall": 90,
+        "Burn": 80,
+        "Thiaw": 80,
+        "L.Miley": 80,
+        "J.Ramsey": 60,
         "Willock": 60,
         "J.Murphy": 70,
         "Barnes": 90,
-        "Osula": 90,
-        "Livramento": 40,
-        "Botman": 30,
+        "Osula": 80,
+        "Dedić": 40,
+        "Botman": 40,
         "Schär": 10,
-        "N.Gonzalez": 30,
-        "J.Ramsey": 40,
-        "Wissa": 50,
+        "N.Gonzalez": 20,
+        "Steur": 40,
         "Fernandez-Pardo": 10,
-        "Elanga": 30
+        "Elanga": 40,
+        "Wissa": 50
       },
       "doubts": [
         "Steur",
@@ -1223,9 +1223,9 @@
     {
       "club": "Nottingham Forest",
       "short": "NFO",
-      "fixture": "Chelsea (H)",
-      "gw": 12,
-      "updated": "26 November 2026",
+      "fixture": "Hull (A)",
+      "gw": 13,
+      "updated": "30 November 2026",
       "formation": "3-4-2-1",
       "rows": [
         [
@@ -1271,17 +1271,17 @@
         "Murillo": 90,
         "Milenković": 90,
         "Jair Cunha": 80,
-        "Schlager": 60,
+        "Schlager": 70,
         "McAtee": 80,
         "Gibbs-White": 90,
-        "Ndoye": 70,
+        "Ndoye": 60,
         "Delap": 80,
         "Aina": 30,
         "Netz": 10,
         "Diomande": 40,
-        "I.Sangaré": 20,
-        "Yates": 50,
-        "Igor Jesus": 40,
+        "I.Sangaré": 30,
+        "Yates": 30,
+        "Igor Jesus": 50,
         "Wood": 10
       },
       "doubts": [],
@@ -1292,28 +1292,28 @@
     {
       "club": "Sunderland",
       "short": "SUN",
-      "fixture": "Tottenham (H)",
-      "gw": 12,
-      "updated": "27 November 2026",
-      "formation": "4-2-3-1",
+      "fixture": "Liverpool (A)",
+      "gw": 13,
+      "updated": "30 November 2026",
+      "formation": "3-4-2-1",
       "rows": [
         [
           "Roefs"
         ],
         [
-          "Reinildo",
           "O'Nien",
-          "Mukiele",
-          "Meunier"
+          "Danso",
+          "Mukiele"
         ],
         [
+          "Reinildo",
           "Ahoka",
-          "Sadiki"
+          "Sadiki",
+          "Hume"
         ],
         [
-          "Talbi",
-          "E.Le Fée",
-          "Hume"
+          "N.Angulo",
+          "Talbi"
         ],
         [
           "Isidor"
@@ -1321,55 +1321,58 @@
       ],
       "ids": {
         "Roefs": 529,
-        "Reinildo": 536,
         "O'Nien": 539,
+        "Danso": 501,
         "Mukiele": 533,
-        "Meunier": 541,
+        "Reinildo": 536,
         "Ahoka": 613,
         "Sadiki": 545,
-        "Talbi": 549,
-        "E.Le Fée": 542,
         "Hume": 534,
+        "N.Angulo": 551,
+        "Talbi": 549,
         "Isidor": 553
       },
       "out": [],
       "chances": {
         "Roefs": 95,
-        "Meunier": 90,
-        "Reinildo": 90,
-        "O'Nien": 80,
-        "Mukiele": 90,
-        "Ahoka": 80,
-        "Sadiki": 90,
-        "E.Le Fée": 90,
         "Hume": 90,
-        "Talbi": 70,
+        "Reinildo": 90,
+        "O'Nien": 90,
+        "Danso": 60,
+        "Mukiele": 90,
+        "Ahoka": 90,
+        "Sadiki": 90,
+        "Talbi": 80,
+        "N.Angulo": 60,
         "Isidor": 90,
         "Methalie": 10,
-        "Alderete": 30,
-        "Rigg": 30,
-        "N.Angulo": 50,
-        "Fofana": 20
+        "Alderete": 40,
+        "Rigg": 40,
+        "E.Le Fée": 20,
+        "Fofana": 40,
+        "Tutierov": 20
       },
-      "doubts": [],
+      "doubts": [
+        "E.Le Fée"
+      ],
       "banned": [],
-      "source_formation": "4-2-3-1",
-      "derived_formation": "4-2-3-1"
+      "source_formation": "3-4-2-1",
+      "derived_formation": "3-4-2-1"
     },
     {
       "club": "Tottenham",
       "short": "TOT",
-      "fixture": "Sunderland (A)",
-      "gw": 12,
-      "updated": "27 November 2026",
+      "fixture": "Fulham (H)",
+      "gw": 13,
+      "updated": "30 November 2026",
       "formation": "4-2-3-1",
       "rows": [
         [
           "Kinsky"
         ],
         [
-          "Udogie",
-          "Senesi",
+          "Robertson",
+          "Van de Ven",
           "Van Hecke",
           "Pedro Porro"
         ],
@@ -1378,7 +1381,7 @@
           "Fernandes"
         ],
         [
-          "Williams-Barnett",
+          "Marmoush",
           "Maddison",
           "Kudus"
         ],
@@ -1388,13 +1391,13 @@
       ],
       "ids": {
         "Kinsky": 496,
-        "Udogie": 506,
-        "Senesi": 498,
+        "Robertson": 502,
+        "Van de Ven": 503,
         "Van Hecke": 112,
         "Pedro Porro": 499,
         "Tonali": 455,
         "Fernandes": 525,
-        "Williams-Barnett": 601,
+        "Marmoush": 401,
         "Maddison": 515,
         "Kudus": 512,
         "Solanke": 526
@@ -1402,23 +1405,24 @@
       "out": [],
       "chances": {
         "Kinsky": 95,
-        "Pedro Porro": 90,
-        "Udogie": 80,
-        "Senesi": 60,
-        "Van Hecke": 90,
+        "Pedro Porro": 50,
+        "Robertson": 60,
+        "Van de Ven": 70,
+        "Van Hecke": 80,
         "Tonali": 70,
-        "Fernandes": 80,
-        "Maddison": 60,
+        "Fernandes": 60,
+        "Maddison": 80,
         "Kudus": 80,
-        "Williams-Barnett": 60,
+        "Marmoush": 80,
         "Solanke": 80,
-        "Robertson": 20,
-        "Van de Ven": 50,
-        "Bentancur": 20,
-        "Gray": 40,
-        "Gallagher": 60,
+        "Udogie": 40,
+        "Senesi": 50,
+        "Gray": 50,
+        "Bentancur": 50,
+        "Gallagher": 50,
         "Bergvall": 10,
-        "Marmoush": 50
+        "Kulusevski": 10,
+        "Williams-Barnett": 30
       },
       "doubts": [
         "Bergvall"
