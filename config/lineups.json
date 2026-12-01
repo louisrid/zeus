@@ -3,7 +3,7 @@
   "source": "Fantasy Football Pundit",
   "source_url": "https://www.fantasyfootballpundit.com/fantasy-premier-league-team-news/",
   "captured": "2026-12-01",
-  "captured_at": "2026-12-01T06:56:04.743Z",
+  "captured_at": "2026-12-01T18:26:51.983Z",
   "official": false,
   "confidence": 0.75,
   "confidence_note": "Named players receive 100% predicted start probability. Every non-named player receives 0% predicted start probability and 0 effective xPTS across the currently available GW1-GW8 window. Raw imported xPTS remains available for audit.",
@@ -29,7 +29,7 @@
       "short": "ARS",
       "fixture": "Brentford (A)",
       "gw": 13,
-      "updated": "30 November 2026",
+      "updated": "1 December 2026",
       "formation": "4-2-3-1",
       "rows": [
         [
@@ -75,7 +75,7 @@
         "Gabriel": 80,
         "Konsa": 70,
         "Bruno G.": 70,
-        "Rice": 60,
+        "Rice": 70,
         "Ødegaard": 80,
         "Madueke": 80,
         "Eze": 50,
@@ -85,7 +85,7 @@
         "Mosquera": 20,
         "Saliba": 20,
         "Lewis-Skelly": 60,
-        "Merino": 60,
+        "Merino": 50,
         "Tzolis": 50,
         "Gyökeres": 40
       },
@@ -239,7 +239,7 @@
       "short": "BRE",
       "fixture": "Arsenal (H)",
       "gw": 13,
-      "updated": "30 November 2026",
+      "updated": "1 December 2026",
       "formation": "4-2-3-1",
       "rows": [
         [
@@ -261,7 +261,7 @@
           "O.Dango"
         ],
         [
-          "Wilson"
+          "Schade"
         ]
       ],
       "ids": {
@@ -275,7 +275,7 @@
         "Anthony": 105,
         "Jensen": 97,
         "O.Dango": 95,
-        "Wilson": 108
+        "Schade": 94
       },
       "out": [],
       "chances": {
@@ -287,18 +287,16 @@
         "M.Sangaré": 60,
         "Janelt": 80,
         "Jensen": 60,
-        "O.Dango": 80,
-        "Anthony": 80,
-        "Wilson": 60,
+        "O.Dango": 90,
+        "Anthony": 90,
+        "Schade": 90,
         "Diouf": 20,
         "Schuster": 40,
         "Yarmoliuk": 40,
         "Damsgaard": 60,
-        "Schade": 60,
-        "Carvalho": 10
+        "Carvalho": 20
       },
       "doubts": [
-        "Wilson",
         "Yarmoliuk"
       ],
       "banned": [],
@@ -310,17 +308,17 @@
       "short": "BHA",
       "fixture": "Bournemouth (A)",
       "gw": 13,
-      "updated": "30 November 2026",
+      "updated": "1 December 2026",
       "formation": "4-2-3-1",
       "rows": [
         [
           "Verbruggen"
         ],
         [
-          "Costinha",
           "F.Kadıoğlu",
           "Struijk",
-          "Svoboda"
+          "Svoboda",
+          "Costinha"
         ],
         [
           "Andrés",
@@ -337,10 +335,10 @@
       ],
       "ids": {
         "Verbruggen": 109,
-        "Costinha": 119,
         "F.Kadıoğlu": 113,
         "Struijk": 328,
         "Svoboda": 120,
+        "Costinha": 119,
         "Andrés": 639,
         "Groß": 124,
         "De Cuyper": 115,
@@ -353,8 +351,8 @@
         "Verbruggen": 95,
         "Costinha": 70,
         "F.Kadıoğlu": 80,
-        "Struijk": 60,
-        "Svoboda": 60,
+        "Struijk": 70,
+        "Svoboda": 70,
         "Andrés": 80,
         "Groß": 90,
         "Ayari": 70,
@@ -362,8 +360,7 @@
         "De Cuyper": 70,
         "Kostoulas": 60,
         "Wieffer": 40,
-        "Vuskovic": 40,
-        "Dunk": 40,
+        "Vuskovic": 60,
         "Hinshelwood": 60,
         "Minteh": 50,
         "Osman": 20,
@@ -371,8 +368,7 @@
       },
       "doubts": [
         "Wieffer",
-        "Vuskovic",
-        "Dunk"
+        "Vuskovic"
       ],
       "banned": [],
       "source_formation": "4-2-3-1",
@@ -595,7 +591,7 @@
       "short": "EVE",
       "fixture": "Aston Villa (A)",
       "gw": 13,
-      "updated": "30 November 2026",
+      "updated": "1 December 2026",
       "formation": "4-2-3-1",
       "rows": [
         [
@@ -646,9 +642,8 @@
         "Röhl": 60,
         "George": 70,
         "Barry": 90,
-        "Maitland-Niles": 20,
-        "Nørgaard": 20,
-        "Hackney": 40,
+        "Maitland-Niles": 30,
+        "Hackney": 50,
         "Alcaraz": 10,
         "Dibling": 40,
         "Johnson": 40,
@@ -732,7 +727,7 @@
       "short": "HUL",
       "fixture": "Nottingham Forest (H)",
       "gw": 13,
-      "updated": "30 November 2026",
+      "updated": "1 December 2026",
       "formation": "4-2-3-1",
       "rows": [
         [
@@ -773,7 +768,7 @@
       "out": [],
       "chances": {
         "Tzolakis": 95,
-        "Coyle": 60,
+        "Coyle": 70,
         "Stroud": 80,
         "Mendy": 90,
         "Ajayi": 90,
@@ -784,7 +779,7 @@
         "Thomas": 60,
         "McBurnie": 90,
         "Giles": 50,
-        "Norton-Cuffy": 50,
+        "Norton-Cuffy": 40,
         "Herrington": 10,
         "Egan": 50,
         "Mouzakitis": 20,
@@ -943,7 +938,7 @@
       "short": "LIV",
       "fixture": "Sunderland (H)",
       "gw": 13,
-      "updated": "30 November 2026",
+      "updated": "1 December 2026",
       "formation": "4-2-3-1",
       "rows": [
         [
@@ -997,14 +992,11 @@
         "Frimpong": 40,
         "Tsimikas": 40,
         "Gomez": 20,
-        "Gravenberch": 10,
-        "Nyoni": 50,
+        "Nyoni": 60,
         "Munoz": 30,
         "Koumas": 10
       },
-      "doubts": [
-        "Gravenberch"
-      ],
+      "doubts": [],
       "banned": [],
       "source_formation": "4-2-3-1",
       "derived_formation": "4-2-3-1"
@@ -1014,7 +1006,7 @@
       "short": "MCI",
       "fixture": "Leeds (H)",
       "gw": 13,
-      "updated": "30 November 2026",
+      "updated": "1 December 2026",
       "formation": "4-2-3-1",
       "rows": [
         [
@@ -1069,8 +1061,8 @@
         "Lewis": 20,
         "O'Reilly": 50,
         "Kovačić": 20,
-        "Foden": 50,
-        "Cherki": 50,
+        "Foden": 60,
+        "Cherki": 40,
         "Allan": 20
       },
       "doubts": [],
@@ -1154,7 +1146,7 @@
       "short": "NEW",
       "fixture": "Man Utd (H)",
       "gw": 13,
-      "updated": "30 November 2026",
+      "updated": "1 December 2026",
       "formation": "4-2-3-1",
       "rows": [
         [
@@ -1210,13 +1202,11 @@
         "Schär": 10,
         "N.Gonzalez": 20,
         "Steur": 40,
-        "Fernandez-Pardo": 10,
-        "Elanga": 40,
+        "Elanga": 50,
         "Wissa": 50
       },
       "doubts": [
-        "Steur",
-        "Fernandez-Pardo"
+        "Steur"
       ],
       "banned": [],
       "source_formation": "4-2-3-1",
