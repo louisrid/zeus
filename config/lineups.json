@@ -2,8 +2,8 @@
   "note": "Predicted line-ups scraped from Fantasy Football Pundit. Rows run back to front: goalkeeper, defenders, midfielders, forwards. Rows are grouped by our own position for each player, not by the source's pitch drawing, because the renderer lays out by position.",
   "source": "Fantasy Football Pundit",
   "source_url": "https://www.fantasyfootballpundit.com/fantasy-premier-league-team-news/",
-  "captured": "2026-12-04",
-  "captured_at": "2026-12-04T18:26:53.830Z",
+  "captured": "2026-12-05",
+  "captured_at": "2026-12-05T06:56:07.579Z",
   "official": false,
   "confidence": 0.75,
   "confidence_note": "Named players receive 100% predicted start probability. Every non-named player receives 0% predicted start probability and 0 effective xPTS across the currently available GW1-GW8 window. Raw imported xPTS remains available for audit.",
@@ -98,7 +98,7 @@
       "short": "AVL",
       "fixture": "Crystal Palace (H)",
       "gw": 14,
-      "updated": "3 December 2026",
+      "updated": "4 December 2026",
       "formation": "4-2-3-1",
       "rows": [
         [
@@ -143,8 +143,8 @@
         "Maatsen": 80,
         "Pau": 70,
         "Lindelöf": 80,
-        "Kamara": 80,
-        "Gomes": 60,
+        "Kamara": 70,
+        "Gomes": 70,
         "McGinn": 90,
         "Alysson": 60,
         "Manzambi": 70,
@@ -237,7 +237,7 @@
       "short": "BRE",
       "fixture": "Man City (H)",
       "gw": 14,
-      "updated": "3 December 2026",
+      "updated": "4 December 2026",
       "formation": "4-2-3-1",
       "rows": [
         [
@@ -304,7 +304,7 @@
       "short": "BHA",
       "fixture": "Nottingham Forest (A)",
       "gw": 14,
-      "updated": "3 December 2026",
+      "updated": "4 December 2026",
       "formation": "4-2-3-1",
       "rows": [
         [
@@ -363,9 +363,7 @@
         "Osman": 10,
         "Georginio": 40
       },
-      "doubts": [
-        "Wieffer"
-      ],
+      "doubts": [],
       "banned": [],
       "source_formation": "4-2-3-1",
       "derived_formation": "4-2-3-1"
@@ -375,7 +373,7 @@
       "short": "CHE",
       "fixture": "Liverpool (H)",
       "gw": 14,
-      "updated": "3 December 2026",
+      "updated": "4 December 2026",
       "formation": "4-2-3-1",
       "rows": [
         [
@@ -432,7 +430,8 @@
         "Henderson": 70,
         "Estêvão": 50,
         "Quenda": 20,
-        "Welbeck": 30
+        "Gittens": 10,
+        "Welbeck": 20
       },
       "doubts": [],
       "banned": [],
@@ -785,6 +784,8 @@
       },
       "doubts": [
         "Giles",
+        "Mendy",
+        "Crooks",
         "Norton-Cuffy",
         "Stroud"
       ],
@@ -811,7 +812,7 @@
         ],
         [
           "Florentino",
-          "Palacios"
+          "Lukić"
         ],
         [
           "Clarke",
@@ -829,7 +830,7 @@
         "Diop": 259,
         "Ouattara": 592,
         "Florentino": 571,
-        "Palacios": 619,
+        "Lukić": 267,
         "Clarke": 313,
         "Enciso": 591,
         "Fatawu": 315,
@@ -838,26 +839,29 @@
       "out": [],
       "chances": {
         "Walton": 90,
-        "Ouattara": 70,
+        "Ouattara": 90,
         "Davis": 90,
         "O'Shea": 90,
         "Diop": 80,
-        "Florentino": 70,
-        "Palacios": 80,
+        "Florentino": 90,
+        "Lukić": 90,
         "Enciso": 80,
         "Fatawu": 60,
         "Clarke": 60,
         "Emersonn": 70,
         "Scherpen": 10,
-        "Furlong": 40,
+        "Furlong": 20,
         "Greaves": 30,
-        "Lukić": 50,
+        "Mehmeti": 10,
+        "Núñez": 10,
         "Maeda": 40,
         "Philogene": 50,
         "Akpom": 10,
         "Flemming": 30
       },
-      "doubts": [],
+      "doubts": [
+        "Furlong"
+      ],
       "banned": [],
       "source_formation": "4-2-3-1",
       "derived_formation": "4-2-3-1"
@@ -982,7 +986,7 @@
       "chances": {
         "A.Becker": 95,
         "Araujo": 80,
-        "Kerkez": 80,
+        "Kerkez": 70,
         "Virgil": 90,
         "Jacquet": 90,
         "Mac Allister": 80,
@@ -992,7 +996,7 @@
         "Ngumoha": 60,
         "Isak": 90,
         "Frimpong": 20,
-        "Tsimikas": 20,
+        "Tsimikas": 30,
         "Gomez": 20,
         "Nyoni": 60,
         "Munoz": 40,
@@ -1056,8 +1060,8 @@
         "Anderson": 70,
         "Bouaddi": 70,
         "Enzo": 90,
-        "Ndiaye": 80,
-        "Doku": 80,
+        "Ndiaye": 70,
+        "Doku": 70,
         "Haaland": 90,
         "Matheus N.": 60,
         "Lewis": 10,
@@ -1065,11 +1069,9 @@
         "Kovačić": 20,
         "Foden": 30,
         "Cherki": 30,
-        "Semenyo": 40
+        "Semenyo": 60
       },
-      "doubts": [
-        "Anderson"
-      ],
+      "doubts": [],
       "banned": [],
       "source_formation": "4-2-3-1",
       "derived_formation": "4-2-3-1"
@@ -1235,7 +1237,7 @@
         [
           "N.Williams",
           "Schlager",
-          "McAtee",
+          "Yates",
           "Muñoz"
         ],
         [
@@ -1253,7 +1255,7 @@
         "Jair Cunha": 474,
         "N.Williams": 469,
         "Schlager": 558,
-        "McAtee": 486,
+        "Yates": 489,
         "Muñoz": 201,
         "Ndoye": 483,
         "Gibbs-White": 480,
@@ -1267,22 +1269,18 @@
         "Murillo": 90,
         "Milenković": 80,
         "Jair Cunha": 80,
-        "Schlager": 80,
-        "McAtee": 60,
+        "Schlager": 90,
+        "Yates": 70,
         "Gibbs-White": 90,
         "Ndoye": 70,
         "Igor Jesus": 80,
         "Aina": 30,
         "Netz": 10,
         "Diomande": 50,
-        "I.Sangaré": 10,
-        "Yates": 50,
+        "I.Sangaré": 40,
         "Wood": 60
       },
-      "doubts": [
-        "Milenković",
-        "McAtee"
-      ],
+      "doubts": [],
       "banned": [],
       "source_formation": "3-4-2-1",
       "derived_formation": "3-4-2-1"
@@ -1411,16 +1409,16 @@
         "Van Hecke": 80,
         "Tonali": 70,
         "Fernandes": 60,
-        "Maddison": 70,
+        "Maddison": 60,
         "Kudus": 80,
         "Marmoush": 80,
-        "Solanke": 70,
+        "Solanke": 60,
         "Udogie": 40,
         "Senesi": 50,
         "Gray": 50,
         "Bentancur": 50,
-        "Gallagher": 50,
-        "Bergvall": 30,
+        "Gallagher": 60,
+        "Bergvall": 40,
         "Kulusevski": 10,
         "Williams-Barnett": 30
       },
