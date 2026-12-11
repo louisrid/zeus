@@ -3,7 +3,7 @@
   "source": "Fantasy Football Scout",
   "source_url": "https://www.fantasyfootballscout.co.uk/team-news",
   "captured": "2026-12-11",
-  "captured_at": "2026-12-11T06:56:23.836Z",
+  "captured_at": "2026-12-11T18:26:59.153Z",
   "official": false,
   "confidence": 0.75,
   "confidence_note": "Named players receive 100% predicted start probability. Every non-named player receives 0% predicted start probability and 0 effective xPTS across the currently available GW1-GW8 window. Raw imported xPTS remains available for audit.",
@@ -29,7 +29,7 @@
       "short": "ARS",
       "fixture": "Bournemouth (H)",
       "gw": null,
-      "updated": "Thu 10th Dec",
+      "updated": "Fri 11th Dec",
       "formation": "4-2-3-1",
       "rows": [
         [
@@ -39,7 +39,7 @@
           "Calafiori",
           "Gabriel",
           "Saliba",
-          "J.Timber"
+          "White"
         ],
         [
           "Bruno G.",
@@ -56,7 +56,7 @@
       ],
       "ids": {
         "Raya": 1,
-        "J.Timber": 5,
+        "White": 10,
         "Saliba": 6,
         "Gabriel": 4,
         "Calafiori": 8,
@@ -72,7 +72,7 @@
       ],
       "chances": null,
       "doubts": [
-        "Zubimendi 50%"
+        "Zubimendi 75%"
       ],
       "banned": [],
       "source_formation": "4-2-3-1",
@@ -125,9 +125,7 @@
         "Mvom Onana"
       ],
       "chances": null,
-      "doubts": [
-        "Ruggeri 50%"
-      ],
+      "doubts": [],
       "banned": [],
       "source_formation": "4-2-3-1",
       "derived_formation": "4-2-3-1"
@@ -137,7 +135,7 @@
       "short": "BOU",
       "fixture": "Arsenal (A)",
       "gw": null,
-      "updated": "Thu 10th Dec",
+      "updated": "Fri 11th Dec",
       "formation": "4-2-3-1",
       "rows": [
         [
@@ -191,7 +189,7 @@
       "short": "BRE",
       "fixture": "Fulham (A)",
       "gw": null,
-      "updated": "Thu 10th Dec",
+      "updated": "Fri 11th Dec",
       "formation": "4-2-3-1",
       "rows": [
         [
@@ -231,10 +229,10 @@
       },
       "out": [
         "Collins",
-        "Furo",
         "Henry",
         "Hickey",
         "Milambo",
+        "Schuster",
         "Wilson"
       ],
       "chances": null,
@@ -248,55 +246,54 @@
       "short": "BHA",
       "fixture": "Everton (H)",
       "gw": null,
-      "updated": "Thu 10th Dec",
+      "updated": "Fri 11th Dec",
       "formation": "4-2-3-1",
       "rows": [
         [
           "Verbruggen"
         ],
         [
-          "Boscagli",
+          "F.Kadıoğlu",
           "Struijk",
           "Vuskovic",
-          "F.Kadıoğlu"
+          "Costinha"
         ],
         [
           "Groß",
-          "Ayari"
+          "Wieffer"
         ],
         [
           "De Cuyper",
-          "Hinshelwood",
+          "Ayari",
           "Gomez"
         ],
         [
-          "Georginio"
+          "Kostoulas"
         ]
       ],
       "ids": {
         "Verbruggen": 109,
-        "F.Kadıoğlu": 113,
+        "Costinha": 119,
         "Vuskovic": 504,
         "Struijk": 328,
-        "Boscagli": 114,
-        "Ayari": 129,
+        "F.Kadıoğlu": 113,
+        "Wieffer": 130,
         "Groß": 124,
         "Gomez": 127,
-        "Hinshelwood": 123,
+        "Ayari": 129,
         "De Cuyper": 115,
-        "Georginio": 125
+        "Kostoulas": 138
       },
       "out": [
         "Dunk",
         "Ferguson",
         "Mitoma",
-        "Tzimas",
         "Yalcouyé",
         "Yohanna"
       ],
       "chances": null,
       "doubts": [
-        "O’Riley 75%"
+        "Tzimas 25%"
       ],
       "banned": [
         "Chema Andrés"
@@ -349,8 +346,7 @@
         "Anselmino",
         "Hato",
         "James",
-        "João Pedro",
-        "Lacroix"
+        "João Pedro"
       ],
       "chances": null,
       "doubts": [],
@@ -363,21 +359,21 @@
       "short": "COV",
       "fixture": "Aston Villa (H)",
       "gw": null,
-      "updated": "Thu 10th Dec",
+      "updated": "Fri 11th Dec",
       "formation": "4-2-3-1",
       "rows": [
         [
           "Rushworth"
         ],
         [
-          "Mfuni",
+          "Dasilva",
           "Pinnock",
           "Thomas",
           "van Ewijk"
         ],
         [
-          "Hamer",
-          "Onyeka"
+          "Torp",
+          "Hamer"
         ],
         [
           "Gboho",
@@ -393,9 +389,9 @@
         "van Ewijk": 175,
         "Thomas": 173,
         "Pinnock": 91,
-        "Mfuni": 656,
-        "Onyeka": 104,
+        "Dasilva": 176,
         "Hamer": 584,
+        "Torp": 188,
         "Sakamoto": 185,
         "Rudoni": 183,
         "Gboho": 655,
@@ -408,9 +404,7 @@
       ],
       "chances": null,
       "doubts": [
-        "Amenda 50%",
-        "Woolfenden 50%",
-        "Yirenkyi 50%"
+        "Woolfenden 25%"
       ],
       "banned": [],
       "source_formation": "4-2-3-1",
@@ -526,7 +520,7 @@
       "short": "FUL",
       "fixture": "Brentford (H)",
       "gw": null,
-      "updated": "Thu 10th Dec",
+      "updated": "Fri 11th Dec",
       "formation": "4-2-3-1",
       "rows": [
         [
@@ -544,7 +538,7 @@
         ],
         [
           "Iwobi",
-          "Cairney",
+          "Palacios",
           "Kevin"
         ],
         [
@@ -560,22 +554,20 @@
         "Berge": 265,
         "Charles": 580,
         "Kevin": 263,
-        "Cairney": 266,
+        "Palacios": 570,
         "Iwobi": 261,
         "Muniz": 271
       },
       "out": [
         "Bobb",
-        "Lecomte"
+        "King",
+        "Larsson",
+        "Lecomte",
+        "Sessegnon (Ryan)",
+        "Smith-Rowe"
       ],
       "chances": null,
-      "doubts": [
-        "Andersen 25%",
-        "King 75%",
-        "Larsson 75%",
-        "Sessegnon (Ryan) 75%",
-        "Smith-Rowe 25%"
-      ],
+      "doubts": [],
       "banned": [
         "Bassey"
       ],
@@ -587,7 +579,7 @@
       "short": "HUL",
       "fixture": "Tottenham Hotspur (H)",
       "gw": null,
-      "updated": "Thu 10th Dec",
+      "updated": "Fri 11th Dec",
       "formation": "3-4-3",
       "rows": [
         [
@@ -600,8 +592,8 @@
         ],
         [
           "Giles",
-          "Gourna-Douath",
           "Slater",
+          "Gourna-Douath",
           "Norton-Cuffy"
         ],
         [
@@ -616,8 +608,8 @@
         "Egan": 277,
         "Mendy": 586,
         "Norton-Cuffy": 638,
-        "Slater": 290,
         "Gourna-Douath": 589,
+        "Slater": 290,
         "Giles": 282,
         "Belloumi": 286,
         "McBurnie": 295,
@@ -632,7 +624,7 @@
       ],
       "chances": null,
       "doubts": [
-        "Gelhardt 75%"
+        "Gelhardt 50%"
       ],
       "banned": [],
       "source_formation": "3-4-3",
@@ -643,7 +635,7 @@
       "short": "IPS",
       "fixture": "Newcastle United (H)",
       "gw": null,
-      "updated": "Thu 10th Dec",
+      "updated": "Fri 11th Dec",
       "formation": "4-2-3-1",
       "rows": [
         [
@@ -682,12 +674,11 @@
         "Emersonn": 316
       },
       "out": [
+        "Furlong",
         "Palacios"
       ],
       "chances": null,
-      "doubts": [
-        "Furlong 50%"
-      ],
+      "doubts": [],
       "banned": [],
       "source_formation": "4-2-3-1",
       "derived_formation": "4-2-3-1"
@@ -697,8 +688,8 @@
       "short": "LEE",
       "fixture": "Liverpool (A)",
       "gw": null,
-      "updated": "Thu 10th Dec",
-      "formation": "3-4-3",
+      "updated": "Fri 11th Dec",
+      "formation": "3-4-2-1",
       "rows": [
         [
           "Trafford"
@@ -711,13 +702,15 @@
         [
           "Gudmundsson",
           "Tanaka",
-          "Stach",
+          "Ampadu",
           "Bogle"
         ],
         [
-          "Okafor",
-          "Calvert-Lewin",
-          "Longstaff"
+          "Longstaff",
+          "Wilson"
+        ],
+        [
+          "Calvert-Lewin"
         ]
       ],
       "ids": {
@@ -726,31 +719,34 @@
         "Elvedi": 598,
         "Muharemović": 334,
         "Bogle": 330,
-        "Stach": 335,
+        "Ampadu": 338,
         "Tanaka": 345,
         "Gudmundsson": 331,
+        "Wilson": 260,
         "Longstaff": 339,
-        "Calvert-Lewin": 346,
-        "Okafor": 336
+        "Calvert-Lewin": 346
       },
       "out": [
+        "Aaronson",
         "Mateo Joseph",
-        "James (Daniel)"
+        "Okafor"
       ],
       "chances": null,
       "doubts": [
-        "Okafor 75%"
+        "James (Daniel) 75%",
+        "Nmecha 75%",
+        "Stach 75%"
       ],
       "banned": [],
-      "source_formation": "3-4-3",
-      "derived_formation": "3-4-3"
+      "source_formation": "3-4-2-1",
+      "derived_formation": "3-4-2-1"
     },
     {
       "club": "Liverpool",
       "short": "LIV",
       "fixture": "Leeds United (H)",
       "gw": null,
-      "updated": "Thu 10th Dec",
+      "updated": "Fri 11th Dec",
       "formation": "4-2-3-1",
       "rows": [
         [
@@ -758,9 +754,9 @@
         ],
         [
           "Kerkez",
-          "Virgil",
+          "Araujo",
           "Jacquet",
-          "Araujo"
+          "Gomez"
         ],
         [
           "Nyoni",
@@ -777,9 +773,9 @@
       ],
       "ids": {
         "A.Becker": 350,
-        "Araujo": 579,
+        "Gomez": 359,
         "Jacquet": 362,
-        "Virgil": 356,
+        "Araujo": 579,
         "Kerkez": 358,
         "Szoboszlai": 368,
         "Nyoni": 375,
@@ -791,12 +787,12 @@
       "out": [
         "Bradley",
         "Ekitiké",
-        "Gravenberch",
-        "Leoni"
+        "Gravenberch"
       ],
       "chances": null,
       "doubts": [
-        "Gakpo 75%"
+        "Leoni 25%",
+        "van Dijk 75%"
       ],
       "banned": [
         "Barcola",
@@ -900,13 +896,15 @@
       },
       "out": [
         "Baleba",
-        "Rashford",
+        "Martínez",
         "Sesko",
-        "Ugarte"
+        "Ugarte",
+        "Yoro"
       ],
       "chances": null,
       "doubts": [
-        "Yoro 75%"
+        "Mainoo 75%",
+        "Rashford 75%"
       ],
       "banned": [],
       "source_formation": "4-2-3-1",
@@ -917,7 +915,7 @@
       "short": "NEW",
       "fixture": "Ipswich Town (A)",
       "gw": null,
-      "updated": "Thu 10th Dec",
+      "updated": "Fri 11th Dec",
       "formation": "4-2-3-1",
       "rows": [
         [
@@ -936,10 +934,10 @@
         [
           "Barnes",
           "Willock",
-          "Elanga"
+          "J.Murphy"
         ],
         [
-          "Osula"
+          "Fernandez-Pardo"
         ]
       ],
       "ids": {
@@ -950,10 +948,10 @@
         "Hall": 449,
         "J.Ramsey": 456,
         "N.Gonzalez": 405,
-        "Elanga": 454,
+        "J.Murphy": 457,
         "Willock": 460,
         "Barnes": 453,
-        "Osula": 465
+        "Fernandez-Pardo": 634
       },
       "out": [
         "Jaouen",
@@ -1016,7 +1014,9 @@
         "Savona"
       ],
       "chances": null,
-      "doubts": [],
+      "doubts": [
+        "Igor Jesus 75%"
+      ],
       "banned": [],
       "source_formation": "3-4-2-1",
       "derived_formation": "3-4-2-1"
@@ -1074,7 +1074,9 @@
         "Alderete 25%",
         "Brobbey 75%",
         "Diarra 75%",
-        "Le Fée 50%"
+        "Le Fée 50%",
+        "Reinildo 75%",
+        "Sadiki 75%"
       ],
       "banned": [
         "Meunier"
