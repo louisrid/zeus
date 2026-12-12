@@ -2,8 +2,8 @@
   "note": "Predicted line-ups scraped from Fantasy Football Scout. Rows run back to front: goalkeeper, defenders, midfielders, forwards. Rows are grouped by our own position for each player, not by the source's pitch drawing, because the renderer lays out by position.",
   "source": "Fantasy Football Scout",
   "source_url": "https://www.fantasyfootballscout.co.uk/team-news",
-  "captured": "2026-12-11",
-  "captured_at": "2026-12-11T18:26:59.153Z",
+  "captured": "2026-12-12",
+  "captured_at": "2026-12-12T06:56:10.480Z",
   "official": false,
   "confidence": 0.75,
   "confidence_note": "Named players receive 100% predicted start probability. Every non-named player receives 0% predicted start probability and 0 effective xPTS across the currently available GW1-GW8 window. Raw imported xPTS remains available for audit.",
@@ -83,7 +83,7 @@
       "short": "AVL",
       "fixture": "Coventry City (A)",
       "gw": null,
-      "updated": "Thu 10th Dec",
+      "updated": "Fri 11th Dec",
       "formation": "4-2-3-1",
       "rows": [
         [
@@ -91,12 +91,12 @@
         ],
         [
           "Maatsen",
-          "Mings",
+          "Pau",
           "Lindelöf",
-          "Cash"
+          "Harwood-Bellis"
         ],
         [
-          "Gomes",
+          "Goretzka",
           "Kamara"
         ],
         [
@@ -110,12 +110,12 @@
       ],
       "ids": {
         "Suzuki": 597,
-        "Cash": 32,
+        "Harwood-Bellis": 630,
         "Lindelöf": 37,
-        "Mings": 33,
+        "Pau": 34,
         "Maatsen": 36,
         "Kamara": 47,
-        "Gomes": 54,
+        "Goretzka": 618,
         "Alysson": 52,
         "McGinn": 45,
         "Manzambi": 53,
@@ -306,7 +306,7 @@
       "short": "CHE",
       "fixture": "Manchester City (A)",
       "gw": null,
-      "updated": "Thu 10th Dec",
+      "updated": "Fri 11th Dec",
       "formation": "4-3-3",
       "rows": [
         [
@@ -415,7 +415,7 @@
       "short": "CRY",
       "fixture": "Manchester United (H)",
       "gw": null,
-      "updated": "Thu 10th Dec",
+      "updated": "Fri 11th Dec",
       "formation": "3-4-3",
       "rows": [
         [
@@ -468,7 +468,7 @@
       "short": "EVE",
       "fixture": "Brighton and Hove Albion (A)",
       "gw": null,
-      "updated": "Thu 10th Dec",
+      "updated": "Fri 11th Dec",
       "formation": "4-2-3-1",
       "rows": [
         [
@@ -487,7 +487,7 @@
         [
           "Grealish",
           "Dewsbury-Hall",
-          "Dibling"
+          "Johnson"
         ],
         [
           "Barry"
@@ -501,7 +501,7 @@
         "Mykolenko": 233,
         "Hackney": 247,
         "Garner": 239,
-        "Dibling": 245,
+        "Johnson": 209,
         "Dewsbury-Hall": 236,
         "Grealish": 238,
         "Barry": 249
@@ -806,7 +806,7 @@
       "short": "MCI",
       "fixture": "Chelsea (H)",
       "gw": null,
-      "updated": "Thu 10th Dec",
+      "updated": "Fri 11th Dec",
       "formation": "4-2-3-1",
       "rows": [
         [
@@ -814,8 +814,8 @@
         ],
         [
           "Gvardiol",
-          "Guéhi",
           "Khusanov",
+          "Guéhi",
           "Matheus N."
         ],
         [
@@ -834,8 +834,8 @@
       "ids": {
         "Donnarumma": 384,
         "Matheus N.": 389,
-        "Khusanov": 393,
         "Guéhi": 388,
+        "Khusanov": 393,
         "Gvardiol": 391,
         "Anderson": 481,
         "Bouaddi": 616,
@@ -856,7 +856,7 @@
       "short": "MUN",
       "fixture": "Crystal Palace (A)",
       "gw": null,
-      "updated": "Thu 10th Dec",
+      "updated": "Fri 11th Dec",
       "formation": "4-2-3-1",
       "rows": [
         [
@@ -864,7 +864,7 @@
         ],
         [
           "Shaw",
-          "Maguire",
+          "Heaven",
           "De Ligt",
           "Dalot"
         ],
@@ -885,7 +885,7 @@
         "Lammens": 412,
         "Dalot": 417,
         "De Ligt": 416,
-        "Maguire": 418,
+        "Heaven": 421,
         "Shaw": 423,
         "Tielemans": 43,
         "Andrey Santos": 162,
@@ -970,7 +970,7 @@
       "short": "NFO",
       "fixture": "Sunderland (A)",
       "gw": null,
-      "updated": "Thu 10th Dec",
+      "updated": "Fri 11th Dec",
       "formation": "3-4-2-1",
       "rows": [
         [
@@ -978,7 +978,7 @@
         ],
         [
           "Murillo",
-          "Milenković",
+          "Diomande",
           "Jair Cunha"
         ],
         [
@@ -988,7 +988,7 @@
           "Muñoz"
         ],
         [
-          "Igor Jesus",
+          "Hudson-Odoi",
           "Gibbs-White"
         ],
         [
@@ -998,14 +998,14 @@
       "ids": {
         "Sels": 467,
         "Jair Cunha": 474,
-        "Milenković": 471,
+        "Diomande": 581,
         "Murillo": 472,
         "Muñoz": 201,
         "I.Sangaré": 488,
         "Schlager": 558,
         "N.Williams": 469,
         "Gibbs-White": 480,
-        "Igor Jesus": 491,
+        "Hudson-Odoi": 482,
         "Delap": 167
       },
       "out": [
@@ -1026,7 +1026,7 @@
       "short": "SUN",
       "fixture": "Nottingham Forest (H)",
       "gw": null,
-      "updated": "Thu 10th Dec",
+      "updated": "Fri 11th Dec",
       "formation": "4-2-3-1",
       "rows": [
         [
@@ -1039,13 +1039,13 @@
           "Mukiele"
         ],
         [
-          "Sadiki",
-          "Ahoka"
+          "Ahoka",
+          "Hume"
         ],
         [
           "Talbi",
           "Rigg",
-          "Hume"
+          "N.Angulo"
         ],
         [
           "Isidor"
@@ -1057,9 +1057,9 @@
         "Danso": 501,
         "O'Nien": 539,
         "Reinildo": 536,
-        "Ahoka": 613,
-        "Sadiki": 545,
         "Hume": 534,
+        "Ahoka": 613,
+        "N.Angulo": 551,
         "Rigg": 548,
         "Talbi": 549,
         "Isidor": 553
@@ -1089,7 +1089,7 @@
       "short": "TOT",
       "fixture": "Hull City (A)",
       "gw": null,
-      "updated": "Thu 10th Dec",
+      "updated": "Fri 11th Dec",
       "formation": "4-2-3-1",
       "rows": [
         [
