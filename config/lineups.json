@@ -2,8 +2,8 @@
   "note": "Predicted line-ups scraped from Fantasy Football Scout. Rows run back to front: goalkeeper, defenders, midfielders, forwards. Rows are grouped by our own position for each player, not by the source's pitch drawing, because the renderer lays out by position.",
   "source": "Fantasy Football Scout",
   "source_url": "https://www.fantasyfootballscout.co.uk/team-news",
-  "captured": "2026-12-12",
-  "captured_at": "2026-12-12T18:27:02.241Z",
+  "captured": "2026-12-13",
+  "captured_at": "2026-12-13T06:56:08.474Z",
   "official": false,
   "confidence": 0.75,
   "confidence_note": "Named players receive 100% predicted start probability. Every non-named player receives 0% predicted start probability and 0 effective xPTS across the currently available GW1-GW8 window. Raw imported xPTS remains available for audit.",
@@ -122,6 +122,7 @@
         "N.Jackson": 166
       },
       "out": [
+        "Garnacho",
         "Mvom Onana"
       ],
       "chances": null,
@@ -231,12 +232,13 @@
         "Collins",
         "Henry",
         "Hickey",
-        "Milambo",
         "Schuster",
         "Wilson"
       ],
       "chances": null,
-      "doubts": [],
+      "doubts": [
+        "Yarmolyuk 75%"
+      ],
       "banned": [],
       "source_formation": "4-2-3-1",
       "derived_formation": "4-2-3-1"
@@ -349,7 +351,9 @@
         "João Pedro"
       ],
       "chances": null,
-      "doubts": [],
+      "doubts": [
+        "Emegha 75%"
+      ],
       "banned": [],
       "source_formation": "4-3-3",
       "derived_formation": "4-3-3"
@@ -567,9 +571,7 @@
       ],
       "chances": null,
       "doubts": [],
-      "banned": [
-        "Bassey"
-      ],
+      "banned": [],
       "source_formation": "4-2-3-1",
       "derived_formation": "4-2-3-1"
     },
@@ -731,11 +733,7 @@
         "Okafor"
       ],
       "chances": null,
-      "doubts": [
-        "James (Daniel) 75%",
-        "Nmecha 75%",
-        "Stach 75%"
-      ],
+      "doubts": [],
       "banned": [],
       "source_formation": "3-4-2-1",
       "derived_formation": "3-4-2-1"
@@ -793,10 +791,7 @@
         "Leoni 25%",
         "van Dijk 75%"
       ],
-      "banned": [
-        "Barcola",
-        "Mac Allister"
-      ],
+      "banned": [],
       "source_formation": "4-2-3-1",
       "derived_formation": "4-2-3-1"
     },
@@ -958,9 +953,7 @@
       ],
       "chances": null,
       "doubts": [],
-      "banned": [
-        "Dedic"
-      ],
+      "banned": [],
       "source_formation": "4-2-3-1",
       "derived_formation": "4-2-3-1"
     },
