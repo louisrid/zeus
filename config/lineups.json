@@ -2,8 +2,8 @@
   "note": "Predicted line-ups scraped from Fantasy Football Scout. Rows run back to front: goalkeeper, defenders, midfielders, forwards. Rows are grouped by our own position for each player, not by the source's pitch drawing, because the renderer lays out by position.",
   "source": "Fantasy Football Scout",
   "source_url": "https://www.fantasyfootballscout.co.uk/team-news",
-  "captured": "2026-12-13",
-  "captured_at": "2026-12-13T18:26:52.549Z",
+  "captured": "2026-12-14",
+  "captured_at": "2026-12-14T06:56:02.438Z",
   "official": false,
   "confidence": 0.75,
   "confidence_note": "Named players receive 100% predicted start probability. Every non-named player receives 0% predicted start probability and 0 effective xPTS across the currently available GW1-GW8 window. Raw imported xPTS remains available for audit.",
@@ -126,7 +126,10 @@
         "Mvom Onana"
       ],
       "chances": null,
-      "doubts": [],
+      "doubts": [
+        "Goretzka 75%",
+        "Lindelof 75%"
+      ],
       "banned": [],
       "source_formation": "4-2-3-1",
       "derived_formation": "4-2-3-1"
@@ -297,9 +300,7 @@
       "doubts": [
         "Tzimas 25%"
       ],
-      "banned": [
-        "Chema Andrés"
-      ],
+      "banned": [],
       "source_formation": "4-2-3-1",
       "derived_formation": "4-2-3-1"
     },
@@ -897,8 +898,8 @@
       ],
       "chances": null,
       "doubts": [
-        "Mainoo 75%",
-        "Rashford 75%"
+        "de Ligt 75%",
+        "Matheus Cunha 75%"
       ],
       "banned": [],
       "source_formation": "4-2-3-1",
@@ -1009,7 +1010,9 @@
       "doubts": [
         "Igor Jesus 75%"
       ],
-      "banned": [],
+      "banned": [
+        "Murillo"
+      ],
       "source_formation": "3-4-2-1",
       "derived_formation": "3-4-2-1"
     },
@@ -1064,15 +1067,12 @@
       "chances": null,
       "doubts": [
         "Alderete 25%",
-        "Brobbey 75%",
-        "Diarra 75%",
+        "Isidor 75%",
         "Le Fée 50%",
-        "Reinildo 75%",
-        "Sadiki 75%"
+        "Sadiki 75%",
+        "Talbi 75%"
       ],
-      "banned": [
-        "Meunier"
-      ],
+      "banned": [],
       "source_formation": "4-2-3-1",
       "derived_formation": "4-2-3-1"
     },
