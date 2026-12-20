@@ -2,8 +2,8 @@
   "note": "Predicted line-ups scraped from Fantasy Football Scout. Rows run back to front: goalkeeper, defenders, midfielders, forwards. Rows are grouped by our own position for each player, not by the source's pitch drawing, because the renderer lays out by position.",
   "source": "Fantasy Football Scout",
   "source_url": "https://www.fantasyfootballscout.co.uk/team-news",
-  "captured": "2026-12-19",
-  "captured_at": "2026-12-19T18:26:55.975Z",
+  "captured": "2026-12-20",
+  "captured_at": "2026-12-20T06:56:08.446Z",
   "official": false,
   "confidence": 0.75,
   "confidence_note": "Named players receive 100% predicted start probability. Every non-named player receives 0% predicted start probability and 0 effective xPTS across the currently available GW1-GW8 window. Raw imported xPTS remains available for audit.",
@@ -182,7 +182,9 @@
         "Tóth"
       ],
       "chances": null,
-      "doubts": [],
+      "doubts": [
+        "Scott 75%"
+      ],
       "banned": [],
       "source_formation": "4-2-3-1",
       "derived_formation": "4-2-3-1"
@@ -239,7 +241,9 @@
       ],
       "chances": null,
       "doubts": [],
-      "banned": [],
+      "banned": [
+        "Kelleher"
+      ],
       "source_formation": "4-2-3-1",
       "derived_formation": "4-2-3-1"
     },
@@ -577,7 +581,10 @@
         "Larsson 50%",
         "Smith-Rowe 50%"
       ],
-      "banned": [],
+      "banned": [
+        "Charles",
+        "Robinson"
+      ],
       "source_formation": "4-2-3-1",
       "derived_formation": "4-2-3-1"
     },
@@ -623,7 +630,6 @@
         "Thomas": 642
       },
       "out": [
-        "Giles",
         "Iroegbunam",
         "Matazo",
         "McBurnie",
@@ -632,7 +638,9 @@
         "Targett"
       ],
       "chances": null,
-      "doubts": [],
+      "doubts": [
+        "Giles 75%"
+      ],
       "banned": [],
       "source_formation": "3-5-2",
       "derived_formation": "3-5-2"
@@ -735,16 +743,15 @@
       },
       "out": [
         "Aaronson",
-        "Mateo Joseph",
-        "Okafor"
+        "Mateo Joseph"
       ],
       "chances": null,
       "doubts": [
-        "Calvert-Lewin 75%",
-        "Gudmundsson 75%",
-        "Justin 75%"
+        "Okafor 50%"
       ],
-      "banned": [],
+      "banned": [
+        "Ampadu"
+      ],
       "source_formation": "3-4-2-1",
       "derived_formation": "3-4-2-1"
     },
@@ -802,7 +809,9 @@
       "doubts": [
         "van Dijk 50%"
       ],
-      "banned": [],
+      "banned": [
+        "Araújo"
+      ],
       "source_formation": "4-2-3-1",
       "derived_formation": "4-2-3-1"
     },
@@ -965,8 +974,14 @@
         "Livramento"
       ],
       "chances": null,
-      "doubts": [],
-      "banned": [],
+      "doubts": [
+        "Botman 75%",
+        "Burn 75%",
+        "Dedic 75%"
+      ],
+      "banned": [
+        "Wissa"
+      ],
       "source_formation": "4-2-3-1",
       "derived_formation": "4-2-3-1"
     },
@@ -1136,11 +1151,12 @@
         "Savinho",
         "Mudryk",
         "Odobert",
-        "Simons",
-        "Williams-Barnett"
+        "Simons"
       ],
       "chances": null,
-      "doubts": [],
+      "doubts": [
+        "Williams-Barnett 75%"
+      ],
       "banned": [],
       "source_formation": "4-2-3-1",
       "derived_formation": "4-2-3-1"
