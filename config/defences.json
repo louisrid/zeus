@@ -1,7 +1,7 @@
 {
  "source": "Sports Mole",
  "source_url": "https://www.sportsmole.co.uk/football/premier-league/best-defence.html",
- "captured": "2026-12-20T06:56:11.776Z",
+ "captured": "2026-12-20T18:27:20.740Z",
  "attack": {
   "overall": [
    {
@@ -31,8 +31,8 @@
     "goals": 22,
     "per_game": 1.38,
     "form_last3": 1.67,
-    "adjusted": 0.99,
-    "rating": 49
+    "adjusted": 0.98,
+    "rating": 48
    },
    {
     "team": "Man Utd",
@@ -47,52 +47,52 @@
    {
     "team": "Everton",
     "code": "EVE",
-    "games": 15,
-    "goals": 17,
+    "games": 16,
+    "goals": 18,
     "per_game": 1.13,
     "form_last3": 1.33,
-    "adjusted": 0.81,
-    "rating": 31
+    "adjusted": 0.82,
+    "rating": 32
    },
    {
     "team": "Crystal Palace",
     "code": "CRY",
-    "games": 15,
-    "goals": 20,
-    "per_game": 1.33,
-    "form_last3": 2,
-    "adjusted": 0.99,
-    "rating": 49
+    "games": 16,
+    "goals": 22,
+    "per_game": 1.38,
+    "form_last3": 2.33,
+    "adjusted": 1.05,
+    "rating": 55
    },
    {
     "team": "Ipswich Town",
     "code": "IPS",
-    "games": 15,
+    "games": 16,
     "goals": 18,
-    "per_game": 1.2,
+    "per_game": 1.13,
     "form_last3": 0.33,
-    "adjusted": 0.75,
-    "rating": 25
+    "adjusted": 0.77,
+    "rating": 27
    },
    {
     "team": "Sunderland",
     "code": "SUN",
-    "games": 15,
-    "goals": 12,
-    "per_game": 0.8,
-    "form_last3": 1.33,
+    "games": 16,
+    "goals": 14,
+    "per_game": 0.88,
+    "form_last3": 1.67,
     "adjusted": 0.7,
     "rating": 20
    },
    {
     "team": "Nott'm Forest",
     "code": "NFO",
-    "games": 15,
-    "goals": 15,
-    "per_game": 1,
-    "form_last3": 1,
-    "adjusted": 0.77,
-    "rating": 27
+    "games": 16,
+    "goals": 17,
+    "per_game": 1.06,
+    "form_last3": 1.33,
+    "adjusted": 0.82,
+    "rating": 32
    },
    {
     "team": "Leeds",
@@ -127,12 +127,12 @@
    {
     "team": "Brighton",
     "code": "BHA",
-    "games": 15,
-    "goals": 28,
-    "per_game": 1.87,
-    "form_last3": 0.67,
-    "adjusted": 1.22,
-    "rating": 72
+    "games": 16,
+    "goals": 32,
+    "per_game": 2,
+    "form_last3": 2,
+    "adjusted": 1.35,
+    "rating": 85
    },
    {
     "team": "Aston Villa",
@@ -151,8 +151,8 @@
     "goals": 32,
     "per_game": 2,
     "form_last3": 2,
-    "adjusted": 1.39,
-    "rating": 89
+    "adjusted": 1.38,
+    "rating": 88
    },
    {
     "team": "Bournemouth",
@@ -171,8 +171,8 @@
     "goals": 25,
     "per_game": 1.56,
     "form_last3": 2.33,
-    "adjusted": 1.19,
-    "rating": 69
+    "adjusted": 1.18,
+    "rating": 68
    },
    {
     "team": "Liverpool",
@@ -223,8 +223,8 @@
     "goals": 12,
     "per_game": 1.5,
     "form_last3": 1.67,
-    "adjusted": 0.86,
-    "rating": 36
+    "adjusted": 0.85,
+    "rating": 35
    },
    {
     "team": "Hull City",
@@ -243,8 +243,8 @@
     "goals": 13,
     "per_game": 1.86,
     "form_last3": 2.33,
-    "adjusted": 1.19,
-    "rating": 69
+    "adjusted": 1.18,
+    "rating": 68
    },
    {
     "team": "Everton",
@@ -263,8 +263,8 @@
     "goals": 11,
     "per_game": 1.57,
     "form_last3": 1.67,
-    "adjusted": 1.02,
-    "rating": 52
+    "adjusted": 1.01,
+    "rating": 51
    },
    {
     "team": "Ipswich Town",
@@ -279,22 +279,22 @@
    {
     "team": "Sunderland",
     "code": "SUN",
-    "games": 7,
-    "goals": 4,
-    "per_game": 0.57,
-    "form_last3": 1,
-    "adjusted": 0.53,
-    "rating": 3
+    "games": 8,
+    "goals": 6,
+    "per_game": 0.75,
+    "form_last3": 1.33,
+    "adjusted": 0.61,
+    "rating": 11
    },
    {
     "team": "Nott'm Forest",
     "code": "NFO",
-    "games": 7,
-    "goals": 6,
-    "per_game": 0.86,
-    "form_last3": 2,
-    "adjusted": 0.88,
-    "rating": 38
+    "games": 8,
+    "goals": 8,
+    "per_game": 1,
+    "form_last3": 1.67,
+    "adjusted": 0.85,
+    "rating": 35
    },
    {
     "team": "Leeds",
@@ -303,8 +303,8 @@
     "goals": 15,
     "per_game": 1.88,
     "form_last3": 2.67,
-    "adjusted": 1.09,
-    "rating": 59
+    "adjusted": 1.08,
+    "rating": 58
    },
    {
     "team": "Brentford",
@@ -323,18 +323,18 @@
     "goals": 11,
     "per_game": 1.38,
     "form_last3": 1.33,
-    "adjusted": 0.78,
-    "rating": 28
+    "adjusted": 0.77,
+    "rating": 27
    },
    {
     "team": "Brighton",
     "code": "BHA",
-    "games": 7,
-    "goals": 17,
-    "per_game": 2.43,
-    "form_last3": 1.33,
-    "adjusted": 1.46,
-    "rating": 96
+    "games": 8,
+    "goals": 21,
+    "per_game": 2.63,
+    "form_last3": 2,
+    "adjusted": 1.5,
+    "rating": 100
    },
    {
     "team": "Aston Villa",
@@ -343,8 +343,8 @@
     "goals": 11,
     "per_game": 1.38,
     "form_last3": 1.67,
-    "adjusted": 0.88,
-    "rating": 38
+    "adjusted": 0.87,
+    "rating": 37
    },
    {
     "team": "Man City",
@@ -353,8 +353,8 @@
     "goals": 19,
     "per_game": 2.11,
     "form_last3": 2.33,
-    "adjusted": 1.44,
-    "rating": 94
+    "adjusted": 1.43,
+    "rating": 93
    },
    {
     "team": "Bournemouth",
@@ -373,8 +373,8 @@
     "goals": 10,
     "per_game": 1.25,
     "form_last3": 1.33,
-    "adjusted": 0.84,
-    "rating": 34
+    "adjusted": 0.83,
+    "rating": 33
    },
    {
     "team": "Liverpool",
@@ -403,7 +403,7 @@
     "goals": 19,
     "per_game": 2.38,
     "form_last3": 2,
-    "adjusted": 1.56,
+    "adjusted": 1.57,
     "rating": 100
    }
   ],
@@ -451,32 +451,32 @@
    {
     "team": "Everton",
     "code": "EVE",
-    "games": 8,
-    "goals": 6,
-    "per_game": 0.75,
-    "form_last3": 0.67,
-    "adjusted": 0.73,
-    "rating": 23
+    "games": 9,
+    "goals": 7,
+    "per_game": 0.78,
+    "form_last3": 1,
+    "adjusted": 0.81,
+    "rating": 31
    },
    {
     "team": "Crystal Palace",
     "code": "CRY",
-    "games": 8,
-    "goals": 9,
-    "per_game": 1.13,
+    "games": 9,
+    "goals": 11,
+    "per_game": 1.22,
     "form_last3": 2,
-    "adjusted": 1.02,
-    "rating": 52
+    "adjusted": 1.09,
+    "rating": 59
    },
    {
     "team": "Ipswich Town",
     "code": "IPS",
-    "games": 8,
+    "games": 9,
     "goals": 10,
-    "per_game": 1.25,
+    "per_game": 1.11,
     "form_last3": 0.33,
-    "adjusted": 0.76,
-    "rating": 26
+    "adjusted": 0.74,
+    "rating": 24
    },
    {
     "team": "Sunderland",
@@ -495,8 +495,8 @@
     "goals": 9,
     "per_game": 1.13,
     "form_last3": 1,
-    "adjusted": 0.84,
-    "rating": 34
+    "adjusted": 0.83,
+    "rating": 33
    },
    {
     "team": "Leeds",
@@ -505,8 +505,8 @@
     "goals": 7,
     "per_game": 0.88,
     "form_last3": 1.33,
-    "adjusted": 0.87,
-    "rating": 37
+    "adjusted": 0.88,
+    "rating": 38
    },
    {
     "team": "Brentford",
@@ -515,7 +515,7 @@
     "goals": 12,
     "per_game": 1.71,
     "form_last3": 2,
-    "adjusted": 1.51,
+    "adjusted": 1.52,
     "rating": 100
    },
    {
@@ -535,8 +535,8 @@
     "goals": 11,
     "per_game": 1.38,
     "form_last3": 0,
-    "adjusted": 0.8,
-    "rating": 30
+    "adjusted": 0.81,
+    "rating": 31
    },
    {
     "team": "Aston Villa",
@@ -545,7 +545,7 @@
     "goals": 16,
     "per_game": 2.29,
     "form_last3": 4,
-    "adjusted": 1.86,
+    "adjusted": 1.84,
     "rating": 100
    },
    {
@@ -555,8 +555,8 @@
     "goals": 13,
     "per_game": 1.86,
     "form_last3": 1.33,
-    "adjusted": 1.4,
-    "rating": 90
+    "adjusted": 1.41,
+    "rating": 91
    },
    {
     "team": "Bournemouth",
@@ -565,8 +565,8 @@
     "goals": 12,
     "per_game": 1.71,
     "form_last3": 1.67,
-    "adjusted": 1.25,
-    "rating": 75
+    "adjusted": 1.23,
+    "rating": 73
    },
    {
     "team": "Newcastle",
@@ -575,7 +575,7 @@
     "goals": 15,
     "per_game": 1.88,
     "form_last3": 2.67,
-    "adjusted": 1.65,
+    "adjusted": 1.64,
     "rating": 100
    },
    {
@@ -585,8 +585,8 @@
     "goals": 11,
     "per_game": 1.57,
     "form_last3": 1.33,
-    "adjusted": 0.98,
-    "rating": 48
+    "adjusted": 0.97,
+    "rating": 47
    },
    {
     "team": "Fulham",
@@ -595,8 +595,8 @@
     "goals": 7,
     "per_game": 0.78,
     "form_last3": 1,
-    "adjusted": 0.69,
-    "rating": 19
+    "adjusted": 0.68,
+    "rating": 18
    },
    {
     "team": "Chelsea",
@@ -1850,6 +1850,30 @@
    "hs": 2,
    "as": 1,
    "kickoff": "2026-12-19T17:30:00Z"
+  },
+  {
+   "gw": 16,
+   "home": "BHA",
+   "away": "IPS",
+   "hs": 4,
+   "as": 0,
+   "kickoff": "2026-12-20T14:00:00Z"
+  },
+  {
+   "gw": 16,
+   "home": "NFO",
+   "away": "EVE",
+   "hs": 2,
+   "as": 1,
+   "kickoff": "2026-12-20T14:00:00Z"
+  },
+  {
+   "gw": 16,
+   "home": "SUN",
+   "away": "CRY",
+   "hs": 2,
+   "as": 2,
+   "kickoff": "2026-12-20T14:00:00Z"
   }
  ],
  "team_names": {
@@ -1883,7 +1907,7 @@
    "avg_per_game": 0.73,
    "clean_sheets": 9,
    "rating": 100,
-   "adjusted": 0.47
+   "adjusted": 0.46
   },
   {
    "team": "Arsenal",
@@ -1901,7 +1925,7 @@
    "avg_per_game": 0.75,
    "clean_sheets": 6,
    "rating": 100,
-   "adjusted": 0.5
+   "adjusted": 0.49
   },
   {
    "team": "Liverpool",
@@ -1918,8 +1942,8 @@
    "goals_against": 16,
    "avg_per_game": 1,
    "clean_sheets": 6,
-   "rating": 85,
-   "adjusted": 0.65
+   "rating": 86,
+   "adjusted": 0.64
   },
   {
    "team": "Brentford",
@@ -1927,8 +1951,8 @@
    "goals_against": 17,
    "avg_per_game": 1.06,
    "clean_sheets": 6,
-   "rating": 67,
-   "adjusted": 0.83
+   "rating": 68,
+   "adjusted": 0.82
   },
   {
    "team": "Tottenham Hotspur",
@@ -1954,8 +1978,8 @@
    "goals_against": 21,
    "avg_per_game": 1.31,
    "clean_sheets": 4,
-   "rating": 54,
-   "adjusted": 0.96
+   "rating": 55,
+   "adjusted": 0.95
   },
   {
    "team": "Newcastle United",
@@ -1972,8 +1996,8 @@
    "goals_against": 21,
    "avg_per_game": 1.4,
    "clean_sheets": 4,
-   "rating": 50,
-   "adjusted": 1
+   "rating": 45,
+   "adjusted": 1.05
   },
   {
    "team": "Bournemouth",
@@ -1981,8 +2005,8 @@
    "goals_against": 22,
    "avg_per_game": 1.38,
    "clean_sheets": 5,
-   "rating": 40,
-   "adjusted": 1.1
+   "rating": 41,
+   "adjusted": 1.09
   },
   {
    "team": "Aston Villa",
@@ -1990,8 +2014,8 @@
    "goals_against": 23,
    "avg_per_game": 1.53,
    "clean_sheets": 4,
-   "rating": 34,
-   "adjusted": 1.16
+   "rating": 36,
+   "adjusted": 1.14
   },
   {
    "team": "Fulham",
@@ -2008,8 +2032,8 @@
    "goals_against": 23,
    "avg_per_game": 1.53,
    "clean_sheets": 5,
-   "rating": 48,
-   "adjusted": 1.02
+   "rating": 45,
+   "adjusted": 1.05
   },
   {
    "team": "Chelsea",
@@ -2017,8 +2041,8 @@
    "goals_against": 27,
    "avg_per_game": 1.8,
    "clean_sheets": 3,
-   "rating": 26,
-   "adjusted": 1.24
+   "rating": 27,
+   "adjusted": 1.23
   },
   {
    "team": "Ipswich Town",
@@ -2027,7 +2051,7 @@
    "avg_per_game": 2.07,
    "clean_sheets": 0,
    "rating": 0,
-   "adjusted": 1.6
+   "adjusted": 1.62
   },
   {
    "team": "Manchester United",
@@ -2045,7 +2069,7 @@
    "avg_per_game": 2.13,
    "clean_sheets": 2,
    "rating": 0,
-   "adjusted": 1.67
+   "adjusted": 1.66
   },
   {
    "team": "Crystal Palace",
@@ -2054,7 +2078,7 @@
    "avg_per_game": 2.4,
    "clean_sheets": 1,
    "rating": 0,
-   "adjusted": 1.58
+   "adjusted": 1.67
   }
  ],
  "home": [
@@ -2065,7 +2089,7 @@
    "avg_per_game": 0.43,
    "clean_sheets": 4,
    "rating": 100,
-   "adjusted": 0.37
+   "adjusted": 0.35
   },
   {
    "team": "Leeds United",
@@ -2074,7 +2098,7 @@
    "avg_per_game": 0.5,
    "clean_sheets": 3,
    "rating": 100,
-   "adjusted": 0.41
+   "adjusted": 0.42
   },
   {
    "team": "Arsenal",
@@ -2091,8 +2115,8 @@
    "goals_against": 6,
    "avg_per_game": 0.75,
    "clean_sheets": 4,
-   "rating": 98,
-   "adjusted": 0.52
+   "rating": 99,
+   "adjusted": 0.51
   },
   {
    "team": "Nottingham Forest",
@@ -2100,8 +2124,8 @@
    "goals_against": 6,
    "avg_per_game": 0.86,
    "clean_sheets": 2,
-   "rating": 91,
-   "adjusted": 0.59
+   "rating": 86,
+   "adjusted": 0.64
   },
   {
    "team": "Bournemouth",
@@ -2109,8 +2133,8 @@
    "goals_against": 7,
    "avg_per_game": 0.78,
    "clean_sheets": 4,
-   "rating": 81,
-   "adjusted": 0.69
+   "rating": 83,
+   "adjusted": 0.67
   },
   {
    "team": "Liverpool",
@@ -2118,8 +2142,8 @@
    "goals_against": 8,
    "avg_per_game": 0.89,
    "clean_sheets": 4,
-   "rating": 77,
-   "adjusted": 0.73
+   "rating": 79,
+   "adjusted": 0.71
   },
   {
    "team": "Tottenham Hotspur",
@@ -2145,8 +2169,8 @@
    "goals_against": 8,
    "avg_per_game": 1.14,
    "clean_sheets": 3,
-   "rating": 55,
-   "adjusted": 0.95
+   "rating": 31,
+   "adjusted": 1.19
   },
   {
    "team": "Brentford",
@@ -2154,8 +2178,8 @@
    "goals_against": 9,
    "avg_per_game": 1,
    "clean_sheets": 4,
-   "rating": 57,
-   "adjusted": 0.93
+   "rating": 58,
+   "adjusted": 0.92
   },
   {
    "team": "Newcastle United",
@@ -2163,8 +2187,8 @@
    "goals_against": 11,
    "avg_per_game": 1.38,
    "clean_sheets": 0,
-   "rating": 36,
-   "adjusted": 1.14
+   "rating": 37,
+   "adjusted": 1.13
   },
   {
    "team": "Aston Villa",
@@ -2172,8 +2196,8 @@
    "goals_against": 11,
    "avg_per_game": 1.38,
    "clean_sheets": 1,
-   "rating": 31,
-   "adjusted": 1.19
+   "rating": 33,
+   "adjusted": 1.17
   },
   {
    "team": "Manchester City",
@@ -2181,8 +2205,8 @@
    "goals_against": 12,
    "avg_per_game": 1.33,
    "clean_sheets": 2,
-   "rating": 44,
-   "adjusted": 1.06
+   "rating": 45,
+   "adjusted": 1.05
   },
   {
    "team": "Fulham",
@@ -2200,7 +2224,7 @@
    "avg_per_game": 1.71,
    "clean_sheets": 0,
    "rating": 0,
-   "adjusted": 1.55
+   "adjusted": 1.53
   },
   {
    "team": "Chelsea",
@@ -2208,8 +2232,8 @@
    "goals_against": 13,
    "avg_per_game": 1.63,
    "clean_sheets": 2,
-   "rating": 19,
-   "adjusted": 1.31
+   "rating": 21,
+   "adjusted": 1.29
   },
   {
    "team": "Manchester United",
@@ -2218,7 +2242,7 @@
    "avg_per_game": 2.29,
    "clean_sheets": 0,
    "rating": 0,
-   "adjusted": 1.85
+   "adjusted": 1.86
   },
   {
    "team": "Coventry City",
@@ -2227,7 +2251,7 @@
    "avg_per_game": 2.13,
    "clean_sheets": 1,
    "rating": 0,
-   "adjusted": 1.83
+   "adjusted": 1.81
   },
   {
    "team": "Crystal Palace",
@@ -2246,8 +2270,8 @@
    "goals_against": 7,
    "avg_per_game": 0.88,
    "clean_sheets": 4,
-   "rating": 87,
-   "adjusted": 0.63
+   "rating": 88,
+   "adjusted": 0.62
   },
   {
    "team": "Liverpool",
@@ -2273,8 +2297,8 @@
    "goals_against": 8,
    "avg_per_game": 1,
    "clean_sheets": 3,
-   "rating": 93,
-   "adjusted": 0.57
+   "rating": 94,
+   "adjusted": 0.56
   },
   {
    "team": "Brentford",
@@ -2282,8 +2306,8 @@
    "goals_against": 8,
    "avg_per_game": 1.14,
    "clean_sheets": 2,
-   "rating": 85,
-   "adjusted": 0.65
+   "rating": 87,
+   "adjusted": 0.63
   },
   {
    "team": "Manchester City",
@@ -2291,8 +2315,8 @@
    "goals_against": 9,
    "avg_per_game": 1.29,
    "clean_sheets": 2,
-   "rating": 58,
-   "adjusted": 0.92
+   "rating": 59,
+   "adjusted": 0.91
   },
   {
    "team": "Tottenham Hotspur",
@@ -2300,8 +2324,8 @@
    "goals_against": 9,
    "avg_per_game": 1.13,
    "clean_sheets": 3,
-   "rating": 69,
-   "adjusted": 0.81
+   "rating": 71,
+   "adjusted": 0.79
   },
   {
    "team": "Newcastle United",
@@ -2345,8 +2369,8 @@
    "goals_against": 13,
    "avg_per_game": 1.63,
    "clean_sheets": 2,
-   "rating": 44,
-   "adjusted": 1.06
+   "rating": 47,
+   "adjusted": 1.03
   },
   {
    "team": "Chelsea",
@@ -2354,8 +2378,8 @@
    "goals_against": 14,
    "avg_per_game": 2,
    "clean_sheets": 1,
-   "rating": 5,
-   "adjusted": 1.45
+   "rating": 8,
+   "adjusted": 1.42
   },
   {
    "team": "Nottingham Forest",
@@ -2363,8 +2387,8 @@
    "goals_against": 14,
    "avg_per_game": 1.75,
    "clean_sheets": 0,
-   "rating": 32,
-   "adjusted": 1.18
+   "rating": 33,
+   "adjusted": 1.17
   },
   {
    "team": "Bournemouth",
@@ -2372,8 +2396,8 @@
    "goals_against": 15,
    "avg_per_game": 2.14,
    "clean_sheets": 1,
-   "rating": 18,
-   "adjusted": 1.32
+   "rating": 16,
+   "adjusted": 1.34
   },
   {
    "team": "Sunderland",
@@ -2390,8 +2414,8 @@
    "goals_against": 16,
    "avg_per_game": 2,
    "clean_sheets": 0,
-   "rating": 9,
-   "adjusted": 1.41
+   "rating": 10,
+   "adjusted": 1.4
   },
   {
    "team": "Coventry City",
@@ -2409,7 +2433,7 @@
    "avg_per_game": 2.38,
    "clean_sheets": 0,
    "rating": 0,
-   "adjusted": 1.61
+   "adjusted": 1.65
   },
   {
    "team": "Crystal Palace",
@@ -2418,7 +2442,7 @@
    "avg_per_game": 2.38,
    "clean_sheets": 1,
    "rating": 0,
-   "adjusted": 1.52
+   "adjusted": 1.51
   }
  ]
 }
