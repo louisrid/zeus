@@ -3,7 +3,7 @@
   "source": "Fantasy Football Scout",
   "source_url": "https://www.fantasyfootballscout.co.uk/team-news",
   "captured": "2026-12-21",
-  "captured_at": "2026-12-21T06:56:10.892Z",
+  "captured_at": "2026-12-21T18:27:02.254Z",
   "official": false,
   "confidence": 0.75,
   "confidence_note": "Named players receive 100% predicted start probability. Every non-named player receives 0% predicted start probability and 0 effective xPTS across the currently available GW1-GW8 window. Raw imported xPTS remains available for audit.",
@@ -71,9 +71,7 @@
         "Saka"
       ],
       "chances": null,
-      "doubts": [
-        "Zubimendi 75%"
-      ],
+      "doubts": [],
       "banned": [],
       "source_formation": "4-2-3-1",
       "derived_formation": "4-2-3-1"
@@ -299,7 +297,6 @@
       ],
       "chances": null,
       "doubts": [
-        "Struijk 75%",
         "Tzimas 25%"
       ],
       "banned": [],
@@ -467,6 +464,7 @@
       ],
       "chances": null,
       "doubts": [
+        "Mateta 75%",
         "Mitchell 25%"
       ],
       "banned": [],
@@ -520,10 +518,10 @@
         "Norgaard"
       ],
       "chances": null,
-      "doubts": [
-        "Hackney 75%"
+      "doubts": [],
+      "banned": [
+        "Garner"
       ],
-      "banned": [],
       "source_formation": "4-2-3-1",
       "derived_formation": "4-2-3-1"
     },
@@ -919,8 +917,7 @@
       "chances": null,
       "doubts": [
         "de Ligt 50%",
-        "Martínez 50%",
-        "Matheus Cunha 50%"
+        "Martínez 50%"
       ],
       "banned": [],
       "source_formation": "4-2-3-1",
@@ -1036,9 +1033,7 @@
       ],
       "chances": null,
       "doubts": [],
-      "banned": [
-        "Murillo"
-      ],
+      "banned": [],
       "source_formation": "3-4-2-1",
       "derived_formation": "3-4-2-1"
     },
@@ -1095,9 +1090,9 @@
       "doubts": [
         "Alderete 25%",
         "Ballard 50%",
+        "Brobbey 75%",
         "Isidor 50%",
-        "Le Fée 50%",
-        "Sadiki 75%"
+        "Le Fée 50%"
       ],
       "banned": [],
       "source_formation": "3-4-2-1",
