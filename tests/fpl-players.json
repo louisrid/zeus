@@ -1,5 +1,5 @@
 {
-  "captured": "2026-12-20T18:27:15.526Z",
+  "captured": "2026-12-21T06:56:07.337Z",
   "note": "Player identity and club, matched by fpl_id against the live ZEUS players table. Club moves are applied only where the id and the web_name both agree, so an ambiguous surname never silently rewrites a different player. 10 clubs corrected on this refresh. Player 403 corrected by id after a rename (Savinho to Sávio) accompanied the club move. Refreshed 30 Aug 2026: 36 players added from the live FPL Copilot export, club resolved via the teams table.",
   "teams": [
     {
@@ -2015,6 +2015,13 @@
       "position": "MID"
     },
     {
+      "fpl_id": 686,
+      "web_name": "Benetton",
+      "name": "Lucca Benetton",
+      "team_id": 8,
+      "position": "GKP"
+    },
+    {
       "fpl_id": 21,
       "web_name": "Nørgaard",
       "name": "Christian Nørgaard",
@@ -3919,6 +3926,13 @@
       "position": "DEF"
     },
     {
+      "fpl_id": 684,
+      "web_name": "Munro",
+      "name": "Reece Munro",
+      "team_id": 16,
+      "position": "DEF"
+    },
+    {
       "fpl_id": 405,
       "web_name": "N.Gonzalez",
       "name": "Nico González Iglesias",
@@ -4904,6 +4918,13 @@
       "name": "Jenson Jones",
       "team_id": 20,
       "position": "DEF"
+    },
+    {
+      "fpl_id": 685,
+      "web_name": "Whittaker",
+      "name": "Jack Whittaker",
+      "team_id": 20,
+      "position": "MID"
     }
   ]
 }
