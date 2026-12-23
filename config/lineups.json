@@ -3,7 +3,7 @@
   "source": "Fantasy Football Scout",
   "source_url": "https://www.fantasyfootballscout.co.uk/team-news",
   "captured": "2026-12-23",
-  "captured_at": "2026-12-23T06:56:31.340Z",
+  "captured_at": "2026-12-23T18:26:58.849Z",
   "official": false,
   "confidence": 0.75,
   "confidence_note": "Named players receive 100% predicted start probability. Every non-named player receives 0% predicted start probability and 0 effective xPTS across the currently available GW1-GW8 window. Raw imported xPTS remains available for audit.",
@@ -355,7 +355,7 @@
       ],
       "chances": null,
       "doubts": [
-        "Gittens 75%"
+        "Gittens 50%"
       ],
       "banned": [
         "Colwill"
