@@ -1,5 +1,6 @@
 "use client";
 import React from "react";
+import ForecastBreakdown from "../../../components/ForecastBreakdown";
 import { useRouter } from "next/navigation";
 import { ArrowLeft } from "lucide-react";
 import DEFCON from "../../../config/defcon-2026-27.mjs";
@@ -224,6 +225,7 @@ export default function PlayerPage({ id }) {
         </div>
       </section>
 
+      <ForecastBreakdown player={p} model={model} gw={core.currentGw} expanded />
       {/* This season */}
       <Section eyebrow="This season" title={`${THIS_SEASON_LABEL} Premier League`}
         empty={thisSeason.length === 0 ? "No gameweeks played yet." : null}>

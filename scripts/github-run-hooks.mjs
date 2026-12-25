@@ -8,7 +8,7 @@
  *   postinstall    (npm ci)            copy the latest code from GitLab (data files and workflows
  *                                      excluded) and stage it, so the run uses it and its publish commit
  *                                      carries it to GitHub
- *   after-lineups  (npm run sync:lineups)  the steps the older workflow lacks: the mean of three and the
+ *   after-lineups  (npm run sync:lineups)  the steps the older workflow lacks: the model average and the
  *                                      Defences results, staged so the publish commit includes them
  */
 import { execSync } from "node:child_process";
@@ -37,7 +37,7 @@ if (ON_UPDATE && !process.env.ZEUS_HOOK_RUNNING) {
     console.log(`Code brought up to date from GitLab ${execSync("git -C /tmp/zeus-gitlab log -1 --format=%h").toString().trim()}.`);
   }
   if (step === "after-lineups") {
-    try { sh("node jobs/blend_xpts_pull.mjs"); } catch { console.log("The mean of three could not be rebuilt this time; the last one stays."); }
+    try { sh("node jobs/blend_xpts_pull.mjs"); } catch { console.log("The model average could not be rebuilt this time; the last one stays."); }
     try { sh("node jobs/defences_pull.mjs"); } catch { console.log("Defences could not be read this time; the last table stays."); }
     sh("git add config/blend-xpts-2026-27.mjs config/defences.json");
   }

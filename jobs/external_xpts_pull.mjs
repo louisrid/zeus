@@ -132,9 +132,11 @@ async function main() {
 
     const xpts = new Array(TOTAL_GWS).fill(0);
     const minutes = new Array(TOTAL_GWS).fill(0);
+    const provided = new Set();
     for (const week of source.gameweeks || []) {
       const gw = Number(week?.gw);
       if (!Number.isInteger(gw) || gw < 1 || gw > TOTAL_GWS) continue;
+      if (week.points != null && String(week.points).trim() && Number.isFinite(Number(week.points))) provided.add(gw);
       xpts[gw - 1] = Number(week?.points) || 0;
       minutes[gw - 1] = Number(week?.minutes) || 0;
     }
@@ -159,6 +161,7 @@ async function main() {
       fpl_id: fplId,
       name: truth?.web_name || source.name,
       source_name: source.name,
+      missing_gws: Array.from({ length: TOTAL_GWS }, (_, i) => i + 1).filter(gw => !provided.has(gw)),
       club,
       position,
       price,
@@ -186,6 +189,7 @@ async function main() {
       fpl_id: fplId,
       name: truth.web_name,
       source_name: truth.web_name,
+      missing_gws: Array.from({ length: TOTAL_GWS }, (_, i) => i + 1),
       club: truth.club,
       position: truth.position,
       price: truth.price,

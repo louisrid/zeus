@@ -56,13 +56,25 @@ export async function GET(request) {
     const from = Math.min(gwFrom, gwTo);
     const to = Math.max(gwFrom, gwTo);
 
+    const dataset = xptsDataFor(scorer.xptsSource);
     const meta = {
       ok: true,
       /* The set this request was served from: the Dashboard's Projections switch, carried as a cookie. */
       xpts_source: scorer.xptsSource,
-      source: xptsDataFor(scorer.xptsSource).source,
-      source_url: xptsDataFor(scorer.xptsSource).source_url,
-      imported_at: xptsDataFor(scorer.xptsSource).imported_at,
+      source: dataset.source,
+      source_url: dataset.source_url,
+      imported_at: dataset.imported_at,
+      attribution: dataset.attribution,
+      // The import timestamp alone can hide an older saved forecast.
+      cached_forecasts: dataset.parts_order ? Object.values(dataset.coverage)
+        .filter(feed => feed.cached && Object.keys(feed.players).some(gw => +gw >= from && +gw <= to))
+        .map(feed => ({ source: feed.name, saved_at: feed.generated_at })) : undefined,
+      models_by_gw: dataset.parts_order ? Object.fromEntries(
+        Array.from({ length: to - from + 1 }, (_, i) => {
+          const week = i + from;
+          return [week, Object.values(dataset.coverage).filter(feed => feed.players[week]).map(feed => feed.name)];
+        })
+      ) : undefined,
       season: EXTERNAL_XPTS_DATA.season,
       current_gameweek: gw,
       /* Two different bounds, and conflating them is the mistake this names explicitly. The horizon is

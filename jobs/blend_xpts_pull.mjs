@@ -1,21 +1,8 @@
-/* MEAN OF THREE: Sideline Quant, FPL GO and FPL Copilot.
- *
- * Writes config/blend-xpts-2026-27.mjs in exactly the shape of config/external-xpts-2026-27.mjs, so the
- * scorer can serve either file unchanged. Run after jobs/external_xpts_pull.mjs, whose Copilot file it
- * reads instead of fetching Copilot again.
- *
- * Coverage differs by source, and a missing figure is never treated as zero:
- *   Sideline Quant  next gameweek only   https://sidelinequant.com/data/latest.json (CC BY 4.0)
- *   FPL GO          next five gameweeks  https://www.fpl-go.com/forecasts, 27 pages of HTML
- *   FPL Copilot     every gameweek       the existing import
- * Each gameweek's figure is the mean of the sources that cover it: three for the next week, two for the
- * four after, Copilot alone beyond that. Minutes are the mean of Sideline's e_mins (next week) and
- * Copilot's minutes. If Sideline or FPL GO cannot be read, the file is still written from what was read
- * and says which sources were used; the update never stops on it.
- *
- * Rows are keyed by FPL element id: Sideline's player_id and FPL GO's compare-checkbox value are both the
- * official id. */
-import { readFile, writeFile } from "node:fs/promises";
+/* Rebuild per-player xPTS from independent forecasts. Copilot supplies
+   the full-season base and identity list, other columns can be missing. */
+import { extras, cachedGo, getContext, score, selectColumns, average, checkRun } from "./projection_feeds.mjs";
+import { advance } from "../lib/forecast-audit.mjs";
+import { writeFile } from "node:fs/promises";
 import path from "node:path";
 import { pathToFileURL } from "node:url";
 
@@ -25,14 +12,13 @@ const SIDELINE_URL = "https://sidelinequant.com/data/latest.json";
 const FPLGO_URL = (page) => `https://www.fpl-go.com/forecasts?horizon=5&sort=points&page=${page}`;
 const HEADERS = { "User-Agent": "Mozilla/5.0 (FPLBot projections reader)", Accept: "*/*" };
 
-const round2 = (n) => Math.round(n * 100) / 100;
-const num = (v) => (v === null || v === undefined || v === "" || !Number.isFinite(Number(v)) ? null : Number(v));
+const num = score;
 
 /* latest.json is a redirect that can lag a round behind (on 2 Nov it still pointed at GW9, which then
    answered 404 "only gameweek 10 is currently published"). When it fails, the error names the published
    round, and that round's own file is read instead. */
 async function fetchSidelineJson(url) {
-  const res = await fetch(url, { headers: { ...HEADERS, Accept: "application/json" } });
+  const res = await fetch(url, { signal: AbortSignal.timeout(15000), headers: { ...HEADERS, Accept: "application/json" } });
   let body = null; try { body = await res.json(); } catch { /* not JSON */ }
   return { ok: res.ok, status: res.status, body };
 }
@@ -48,10 +34,10 @@ async function readSideline() {
   /* Rows are per fixture: a double gameweek has two rows, summed into the gameweek total. */
   for (const row of data.rows || []) {
     const id = Number(row.player_id);
-    const xp = num(row.xP), mins = num(row.e_mins);
+    const xp = num(row.xP), mins = Number(row.e_mins);
     if (!Number.isFinite(id) || xp === null) continue;
     const cur = byId.get(id) || { xp: 0, mins: 0 };
-    cur.xp += xp; cur.mins += mins ?? 0;
+    cur.xp += xp; cur.mins += Number.isFinite(mins) ? mins : 0;
     byId.set(id, cur);
   }
   return { gw, byId, generated_at: data.generated_at || null };
@@ -62,7 +48,7 @@ async function readFplGo() {
   let gws = null;
   let pages = 1;
   for (let page = 1; page <= pages; page += 1) {
-    const res = await fetch(FPLGO_URL(page), { headers: HEADERS });
+    const res = await fetch(FPLGO_URL(page), { signal: AbortSignal.timeout(15000), headers: HEADERS });
     if (!res.ok) throw new Error(`page ${page}: HTTP ${res.status}`);
     const html = await res.text();
     if (page === 1) {
@@ -90,58 +76,105 @@ export async function main() {
   const copilot = (await import(`${COPILOT_URL}?t=${Date.now()}`)).default;
   const length = copilot.rows[0]?.xpts?.length || 38;
 
-  const used = ["FPL Copilot"];
-  let sideline = null, fplgo = null;
-  try { sideline = await readSideline(); used.push("Sideline Quant"); console.log(`Sideline Quant: GW${sideline.gw}, ${sideline.byId.size} players`); }
-  catch (error) { console.log(`Sideline Quant could not be read (${error.message}); the mean is taken without it.`); }
-  try { fplgo = await readFplGo(); used.push("FPL GO"); console.log(`FPL GO: GW${fplgo.gws[0]}-GW${fplgo.gws.at(-1)}, ${fplgo.byId.size} players over ${fplgo.pages} pages`); }
-  catch (error) { console.log(`FPL GO could not be read (${error.message}); the mean is taken without it.`); }
-
-  const rows = copilot.rows.map((row) => {
-    const id = Number(row.fpl_id);
-    const xpts = [], minutes = [], parts = {};
-    for (let i = 0; i < length; i += 1) {
-      const gw = (Number(copilot.gw_from) || 1) + i;
-      const cp = num(row.xpts?.[i]);
-      const sq = sideline && sideline.gw === gw && sideline.byId.has(id) ? sideline.byId.get(id).xp : null;
-      const goIdx = fplgo ? fplgo.gws.indexOf(gw) : -1;
-      const go = goIdx >= 0 && fplgo.byId.has(id) ? fplgo.byId.get(id)[goIdx] : null;
-      const present = [sq, go, cp].filter((v) => v !== null);
-      xpts.push(present.length ? round2(present.reduce((a, b) => a + b, 0) / present.length) : 0);
-      if (present.length > 1) parts[gw] = [sq === null ? null : round2(sq), go, cp];
-      const cpMin = num(row.minutes?.[i]);
-      const sqMin = sideline && sideline.gw === gw && sideline.byId.has(id) ? sideline.byId.get(id).mins : null;
-      const mins = [sqMin, cpMin].filter((v) => v !== null);
-      minutes.push(mins.length ? round2(mins.reduce((a, b) => a + b, 0) / mins.length) : 0);
+  const start = Number(copilot.gw_from) || 1;
+  const gws = Array.from({ length }, (_, i) => start + i);
+  const sources = [
+    { key: "copilot", name: "FPL Copilot", url: copilot.source_url,
+      read: () => ({ gws, at: copilot.imported_at, byId: new Map(copilot.rows.map(r =>
+        [+r.fpl_id, r.xpts.map((v, i) => r.missing_gws?.includes(start + i) ? null : score(v))])) }) },
+    { key: "sideline", name: "Sideline Quant", url: "https://sidelinequant.com/data", async read(ctx) {
+      const sq = await readSideline();
+      checkRun(ctx, sq.gw, sq.generated_at);
+      return { gws: [sq.gw], at: sq.generated_at, minutes: sq.byId,
+        byId: new Map([...sq.byId].map(([id, r]) => [id, [r.xp]])) };
+    }},
+    { key: "fplgo", name: "FPL GO", url: "https://www.fpl-go.com/forecasts", async read(ctx) {
+      try {
+        const go = await readFplGo();
+        if (go.gws[0] !== ctx.gw || go.byId.size < ctx.ids.size * 0.8) throw new Error("stale or incomplete round");
+        return { ...go, at: new Date().toISOString() };
+      } catch (err) {
+        const previous = await import(pathToFileURL(OUT_PATH).href + "?t=" + Date.now()).catch(() => null);
+        const saved = cachedGo(previous?.default, ctx);
+        if (!saved) throw err;
+        console.warn("FPL GO: " + err.message + ". Using snapshot from " + saved.at);
+        return saved;
+      }
+    }},
+    ...extras,
+  ];
+  const ctx = await getContext(copilot);
+  const excluded = {};
+  const feeds = await Promise.all(sources.map(async source => {
+    try { return { ...source, ...await source.read(ctx) }; }
+    catch (e) {
+      if (source.key === "copilot") throw e;
+      excluded[source.key] = /stale|different round/.test(e.message) ? "Out of date" : "Unavailable";
+      console.warn(source.name + " skipped: " + e.message);
+      return null;
     }
-    return {
-      ...row,
-      xpts, minutes, parts,
-      total: Math.round(xpts.reduce((a, b) => a + b, 0) * 10) / 10,
-      display_minutes: minutes[0],
-    };
+  }));
+  const coverage = {};
+  const weeks = {};
+  for (const gw of gws) {
+    const candidates = [];
+    for (const feed of feeds) {
+      const index = feed?.gws.indexOf(gw) ?? -1;
+      if (index < 0) continue;
+      const scores = new Map();
+      for (const [id, points] of feed.byId) {
+        if (ctx.ids.has(id) && Number.isFinite(points[index])) scores.set(id, points[index]);
+      }
+      if (scores.size) candidates.push({ key: feed.key, feed, scores });
+    }
+    const selected = selectColumns(candidates, ctx.ids.size, gw === ctx.gw ? excluded : {});
+    weeks[gw] = new Map(selected.map(c => [c.key, c]));
+    for (const { key, feed, scores } of selected) {
+      coverage[key] ??= { name: feed.name, url: feed.url, generated_at: feed.at || null, cached: !!feed.cached, players: {} };
+      coverage[key].players[gw] = scores.size;
+    }
+    if (gw >= ctx.gw && selected.length !== candidates.length)
+      console.warn("GW" + gw + " incomplete or duplicate columns skipped:", candidates.filter(c => !weeks[gw].has(c.key)).map(c => c.key));
+  }
+  if (!weeks[ctx.gw]?.size) throw new Error("No usable projections for the upcoming round");
+  // Keep the original three slots stable for older readers.
+  const order = ["sideline", "fplgo", "copilot", ...extras.map(s => s.key)];
+  const rows = copilot.rows.map(row => {
+    const id = +row.fpl_id, xpts = [], minutes = [], parts = {};
+    for (const gw of gws) {
+      const selected = weeks[gw];
+      const values = order.map(key => selected.get(key)?.scores.get(id) ?? null);
+      xpts.push(average(values) ?? 0);
+      if (selected.size > 1 || !selected.has("copilot")) parts[gw] = values;
+      const sq = selected.get("sideline")?.feed.minutes.get(id)?.mins;
+      minutes.push(average([row.minutes?.[gw - start], sq]) ?? 0);
+    }
+    return { ...row, xpts, minutes, parts, total: Math.round(xpts.reduce((a, b) => a + b, 0) * 10) / 10,
+      display_minutes: minutes[0] };
   });
-
-  const payload = {
-    ...Object.fromEntries(Object.entries(copilot).filter(([key]) => key !== "rows")),
-    source: `Mean of ${used.join(", ")}`,
-    source_url: "https://sidelinequant.com/data, https://www.fpl-go.com/forecasts, https://api.fplcopilot.com/api/expected-points",
-    imported_at: new Date().toISOString(),
-    sources_used: used,
-    coverage: {
-      sideline: sideline ? { gameweek: sideline.gw, players: sideline.byId.size, generated_at: sideline.generated_at } : null,
-      fplgo: fplgo ? { gameweeks: fplgo.gws, players: fplgo.byId.size } : null,
-      copilot: { imported_at: copilot.imported_at },
-    },
-    attribution: "Sideline Quant data used under CC BY 4.0, https://sidelinequant.com",
-    blend_policy: "Each gameweek is the mean of the sources that cover it; a source that does not cover a week is left out, never counted as zero. parts holds [Sideline, FPL GO, Copilot] wherever more than one source covers the week.",
-    rows,
-  };
-  const header = `/* MEAN-OF-THREE EXPECTED POINTS, 2026/27.\n *\n * GENERATED FILE. Do not edit by hand: run \`node jobs/blend_xpts_pull.mjs\` after jobs/external_xpts_pull.mjs.\n * Written ${payload.imported_at} from ${used.join(", ")}.\n */\nconst DATA = `;
-  await writeFile(OUT_PATH, `${header}${JSON.stringify(payload)};\nexport default DATA;\n`, "utf8");
-  console.log(`Mean projections written for ${rows.length} players from ${used.join(", ")}.`);
+  const active = Object.values(coverage);
+  const used = active.map(s => s.name);
+  const previous = (await import(pathToFileURL(OUT_PATH).href + "?history=" + Date.now()).catch(e => {
+    if (e.code !== "ERR_MODULE_NOT_FOUND") throw e;
+    return {};
+  })).default;
+  const results = (await import("../config/season-actuals-2026-27.mjs")).default;
+  const audit = advance(previous, ctx.events, results.rows, Date.now());
+  if (Date.now() >= ctx.deadline) throw new Error("Deadline passed during import");
+  for (const source of sources) {
+    if (!coverage[source.key]?.players[ctx.gw]) excluded[source.key] ??= "No current forecast";
+  }
+  const payload = { ...copilot, audit, excluded, source: "Mean of " + used.join(", "), source_url: active.map(s => s.url).join(", "),
+    imported_at: new Date().toISOString(), sources_used: used, coverage, next_gw: ctx.gw, parts_order: order,
+    attribution: [coverage.sideline && "Sideline Quant (CC BY 4.0) https://sidelinequant.com",
+      coverage.cat && "Projections: FPL Cat model https://fplcat.com", ...extras.slice(1).filter(e => coverage[e.key]).map(e => e.name + " " + e.url)].filter(Boolean).join(". "),
+    blend_policy: "Equal mean of available forecasts per player and gameweek. Nulls excluded. See parts_order for inputs.",
+    rows };
+  const header = "/* Generated by jobs/blend_xpts_pull.mjs. */\nconst DATA = ";
+  await writeFile(OUT_PATH, header + JSON.stringify(payload) + ";\nexport default DATA;\n", "utf8");
+  console.log("GW" + ctx.gw, [...weeks[ctx.gw]].map(([k, v]) => [k, v.scores.size]));
 }
 
 if (import.meta.url === pathToFileURL(process.argv[1] || "").href) {
-  main().catch((error) => { console.error(error); process.exit(1); });
+  main().catch(error => { console.error(error); process.exit(1); });
 }

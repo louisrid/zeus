@@ -146,7 +146,7 @@ export default function UpdateData({ onFinished = null }) {
      the deploy lands and the page is reloaded. */
   const sources = [
     ["Projections", EXTERNAL_XPTS_DATA?.imported_at],
-    ["Mean of 3 projections", BLEND_XPTS_DATA?.imported_at],
+    ["Model average", BLEND_XPTS_DATA?.imported_at],
     ["Defensive rates", DEFCON_LIVE?.captured],
     ["Fixture difficulty", FDR?.captured],
     ["Predicted line-ups", LINEUPS?.captured],

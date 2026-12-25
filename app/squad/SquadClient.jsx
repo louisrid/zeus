@@ -1,5 +1,6 @@
 "use client";
 import React from "react";
+import ForecastBreakdown from "../../components/ForecastBreakdown";
 import { usePersistentState, GAMEWEEK_TTL_MS } from "../../lib/use-persistent-state.jsx";
 import { Wand2 } from "lucide-react";
 import { loadCore, nextFixtures } from "../../lib/data";
@@ -1936,6 +1937,7 @@ export default function SquadClient() {
               </button>
             </div>
 
+            <ForecastBreakdown player={menuFor} model={model} gw={gw} />
             <button onClick={() => { patchWeek({ captain: menuFor.fpl_id, vice: state.vice === menuFor.fpl_id ? null : state.vice }); setMenuFor(null); }}
               className="fb-press" disabled={state.captain === menuFor.fpl_id}
               style={{ height: S.btn, borderRadius: S.radiusSm, background: state.captain === menuFor.fpl_id ? T.plate : T.tag,

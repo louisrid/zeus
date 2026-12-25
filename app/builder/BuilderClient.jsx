@@ -1,5 +1,6 @@
 "use client";
 import React from "react";
+import ForecastBreakdown from "../../components/ForecastBreakdown";
 import { chipUsage, liveTeamForWeek } from "../../lib/plan.mjs";
 import { sanitizePlanWeeks } from "../../lib/plan-sanitize.mjs";
 import { DEFAULT_MINIMUM_BENCH_SPEND } from "../../lib/minimum-bench-spend.mjs";
@@ -2071,6 +2072,7 @@ export default function BuilderClient() {
             </div>
             <FixtureRun fixtures={nextFixtures(core.fixtures, core.teamById, menuFor.team_id, 5)} scale={scale} n={5}
               xpOf={(gw) => model.scoreForGw(menuFor, gw)} />
+            <ForecastBreakdown player={menuFor} model={model} gw={showsOneWeek ? viewGw : gwFrom} />
             <button onClick={() => { setSquad((s) => ({ ...s, captain: menuFor.fpl_id, vice: s.vice === menuFor.fpl_id ? null : s.vice })); setMenuFor(null); say(`${menuFor.web_name} is captain.`); }}
               className="fb-press" style={{ height: S.btn, borderRadius: S.radiusSm, background: T.tag, ...lang(14.5, 700, T.onTag) }}>
               MAKE CAPTAIN
