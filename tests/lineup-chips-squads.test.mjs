@@ -4,7 +4,7 @@ import { readFileSync } from "node:fs";
 
 import { buildExternalProjectionModel, EXTERNAL_XPTS_GAMEWEEKS } from "../lib/external_xpts.mjs";
 import { LINEUP_GATE_APPLIES_FROM, LINEUP_GATE_APPLIES_TO } from "../lib/lineup-xpts.mjs";
-import DATA from "../config/external-xpts-2026-27.mjs";
+import DATA from "../config/blend-xpts-2026-27.mjs";
 import { projectSquad, projectSquadRange } from "../lib/squad-projection.mjs";
 import { buildSavedSquadsPayload } from "../lib/server/squad-brief.mjs";
 
@@ -17,7 +17,7 @@ test("predicted line-ups are the single effective xPTS and start-probability gat
     { id: HAALAND, fpl_id: HAALAND, web_name: "Haaland", name: "Erling Haaland", position: "FWD", team_id: 15, team: "MCI", price: 15.5, own: 72.7 },
     { id: SAKA, fpl_id: SAKA, web_name: "Saka", name: "Bukayo Saka", position: "MID", team_id: 1, team: "ARS", price: 10, own: 40 },
   ];
-  const model = buildExternalProjectionModel(players, { source: "copilot",
+  const model = buildExternalProjectionModel(players, {
     /* The gameweek the gate covers, read from the gate itself. A literal here pinned the test to the
        opening weekend and broke the moment the line-up scraper started naming the real next round. */
     currentGw: LINEUP_GATE_APPLIES_FROM,

@@ -2,7 +2,6 @@
 import React from "react";
 import { T, S, lang, val, code } from "../lib/ui";
 import Collapsible from "./Collapsible";
-import EXTERNAL_XPTS_DATA from "../config/external-xpts-2026-27.mjs";
 import BLEND_XPTS_DATA from "../config/blend-xpts-2026-27.mjs";
 import DEFCON_LIVE from "../config/defcon-live-2026-27.mjs";
 import FDR from "../config/fdr-2026-27.mjs";
@@ -145,7 +144,6 @@ export default function UpdateData({ onFinished = null }) {
      report of what the jobs believe they did, so after a successful run it still reads as it was until
      the deploy lands and the page is reloaded. */
   const sources = [
-    ["Projections", EXTERNAL_XPTS_DATA?.imported_at],
     ["Model average", BLEND_XPTS_DATA?.imported_at],
     ["Defensive rates", DEFCON_LIVE?.captured],
     ["Fixture difficulty", FDR?.captured],

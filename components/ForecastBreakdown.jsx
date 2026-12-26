@@ -21,7 +21,6 @@ export default function ForecastBreakdown({ player, model, gw, expanded = false 
   const low = forecasts[count-1].xp;
   const spread = high-low;
   const displayed = model.scoreForGw(player, week);
-  const single = model.xptsSource==="copilot";
   const raw = row.xpts[week-DATA.gw_from];
   const gated = model.predictedStartOf?.(player)===false;
   const weeks = Math.min(6,DATA.gw_served_to-Number(gw)+1);
@@ -36,9 +35,9 @@ export default function ForecastBreakdown({ player, model, gw, expanded = false 
         style={{...lang(13,700,i===offset?T.onTag:T.text),borderRadius:S.radiusXs,padding:"0 9px",minHeight:S.ctrl,background:i===offset?T.tag:T.row}}>GW{Number(gw)+i}</button>)}
     </div>}
     <div style={{...lang(14,600),margin:"12px 0",lineHeight:1.45}}>
-      Model average <strong style={{color:T.xp}}>{raw?.toFixed(2)}</strong>
+      {gated || raw !== displayed ? <>Before line-up rules · {raw?.toFixed(2)}</> : <>Equal model average</>}
       {count>1 && <> · {low.toFixed(2)} to {high.toFixed(2)} ({spread.toFixed(2)} apart)</>}
-      {single && <div>Copilot only is selected in Settings.</div>}
+      <div>{(100/count).toFixed(2)}% per available model in the average</div>
       {gated && <div>Outside the predicted XI. Zeus applies zero across the planning period.</div>}
       {!gated && model.rawScoreForGw?.(player,week)===0 && displayed>0 && <div>Zeus filled a zero for a predicted starter using later weeks.</div>}
       <div>Before captaincy and chips.</div>

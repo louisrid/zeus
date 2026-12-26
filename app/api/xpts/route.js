@@ -1,7 +1,7 @@
 import { loadForServer } from "../../../lib/server/load.mjs";
-import { EXTERNAL_XPTS_GW_FROM, EXTERNAL_XPTS_GW_TO, xptsDataFor } from "../../../lib/external_xpts.mjs";
+import { EXTERNAL_XPTS_GW_FROM, EXTERNAL_XPTS_GW_TO } from "../../../lib/external_xpts.mjs";
 import { LINEUP_GATE_APPLIES_FROM, LINEUP_GATE_APPLIES_TO } from "../../../lib/lineup-xpts.mjs";
-import EXTERNAL_XPTS_DATA from "../../../config/external-xpts-2026-27.mjs";
+import dataset from "../../../config/blend-xpts-2026-27.mjs";
 import FDR from "../../../config/fdr-2026-27.mjs";
 import DEFCON_LIVE from "../../../config/defcon-live-2026-27.mjs";
 
@@ -25,6 +25,7 @@ import DEFCON_LIVE from "../../../config/defcon-live-2026-27.mjs";
  *   /api/xpts?gw_from=3&gw_to=5       summed across a range, with the per-gameweek split
  *   /api/xpts?name=haaland            one player, matched loosely
  *   /api/xpts?club=MCI&position=MID   filtered
+ *   /api/xpts?view=trial              equal and test forecasts for predicted starters
  *   /api/xpts?view=lineups            the predicted elevens the gate is built from
  *   /api/xpts?view=fixtures           the fixture list, with blanks and doubles marked
  *   /api/xpts?view=fdr&gw_from=5&gw_to=9   every club's run over a range, ranked easiest first
@@ -32,6 +33,7 @@ import DEFCON_LIVE from "../../../config/defcon-live-2026-27.mjs";
  *   /api/xpts?format=text             compact text, for reading rather than parsing
  */
 
+import { currentTrial, trialReport } from "../../../lib/forecast-trial.mjs";
 import { xrKeep } from "../../../lib/xr.mjs";
 
 export const dynamic = "force-dynamic";
@@ -48,6 +50,27 @@ const normalise = (text) => String(text || "")
 export async function GET(request) {
   try {
     const params = new URL(request.url).searchParams;
+    const wantedName = normalise(params.get("name"));
+    const wantedClub = normalise(params.get("club"));
+    const wantedPosition = normalise(params.get("position"));
+    const minimum = Number(params.get("min_xpts"));
+    const limit = Math.min(Math.max(Number(params.get("limit")) || 1000, 1), 1000);
+
+    if (params.get("view") === "trial") {
+      const blend=dataset;
+      const trial=currentTrial(blend);
+      const index=new Map(blend.rows.map(r=>[r.fpl_id,r]));
+      const sample=(trial?.rows??[]).map(([fpl_id,position,mean,minutes,spread,adjusted,count])=>{
+        const row=index.get(fpl_id);
+        return { fpl_id, name:row.name, club:row.club, position, mean, adjusted, minutes, spread,
+          sources:count, weight_per_source:1/count };
+      }).filter(r=>(!wantedName || normalise(r.name).includes(wantedName)) &&
+        (!wantedClub || normalise(r.club)===wantedClub) && (!wantedPosition || normalise(r.position)===wantedPosition));
+      return Response.json({ok:true,view:"trial",applied_to_team:false,baseline:"equal_available",
+        imported_at:blend.imported_at, frozen_at:trial?.frozen, deadline:trial?.deadline,
+        ...trialReport(blend,params.get("shared")==="7"), players:sample.slice(0,limit)});
+    }
+
     const core = await loadForServer();
     const { players, scorer, teamById, gw } = core;
 
@@ -56,12 +79,11 @@ export async function GET(request) {
     const from = Math.min(gwFrom, gwTo);
     const to = Math.max(gwFrom, gwTo);
 
-    const dataset = xptsDataFor(scorer.xptsSource);
     const meta = {
       ok: true,
-      /* The set this request was served from: the Dashboard's Projections switch, carried as a cookie. */
       xpts_source: scorer.xptsSource,
       source: dataset.source,
+      weighting: "equal_available",
       source_url: dataset.source_url,
       imported_at: dataset.imported_at,
       attribution: dataset.attribution,
@@ -75,7 +97,7 @@ export async function GET(request) {
           return [week, Object.values(dataset.coverage).filter(feed => feed.players[week]).map(feed => feed.name)];
         })
       ) : undefined,
-      season: EXTERNAL_XPTS_DATA.season,
+      season: dataset.season,
       current_gameweek: gw,
       /* Two different bounds, and conflating them is the mistake this names explicitly. The horizon is
          how far points are served. The gate window is how far the predicted elevens zero a player his
@@ -107,12 +129,6 @@ export async function GET(request) {
      * games is not the same as five, and a mean alone would hide that. */
     /* Declared before any view runs, because the defcon and fixture views filter on them too. Leaving
        them below meant a view that used them threw at runtime while compiling perfectly. */
-    const wantedName = normalise(params.get("name"));
-    const wantedClub = normalise(params.get("club"));
-    const wantedPosition = normalise(params.get("position"));
-    const minimum = Number(params.get("min_xpts"));
-    const limit = Math.min(Math.max(Number(params.get("limit")) || 1000, 1), 1000);
-
     if (params.get("view") === "fdr") {
       const runs = [];
       for (const [club, weeks] of Object.entries(FDR.clubs || {})) {

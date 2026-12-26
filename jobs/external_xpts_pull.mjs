@@ -494,6 +494,7 @@ const DATA = `;
     season: SEASON,
     captured: importedAt,
     gameweeks_played: playedWeeks,
+    checked_gameweeks: (bootstrap.events || []).filter(e => e.finished && e.data_checked).map(e => e.id),
     note: "What each player actually scored, per gameweek. Only gameweeks that have started are here: a "
       + "week absent from a player means it has not been played, which is not the same as a week he "
       + "played and scored nothing.",

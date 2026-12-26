@@ -1,5 +1,6 @@
 "use client";
 import React from "react";
+import MinutesTrial from "./MinutesTrial";
 import { Panel } from "../../components/Panel";
 import { T, S, lang, val } from "../../lib/ui";
 import seed from "../../config/forecast-history-2026-27.mjs";
@@ -25,6 +26,10 @@ export default function Accuracy() {
     <Panel label="Prediction accuracy">
       <div style={{display:"flex",alignItems:"center",justifyContent:"space-between",flexWrap:"wrap",gap:8}}>
         <h2 style={{...lang(23,700),margin:0}}>Prediction accuracy</h2>
+      </div>
+      <MinutesTrial />
+      <div style={{display:"flex",alignItems:"center",justifyContent:"space-between",flexWrap:"wrap",gap:8}}>
+        <h3 style={{...lang(18,700),margin:0}}>Model history</h3>
         <span style={lang(14,700,T.green)}>{range} · {best.n.toLocaleString("en-GB")} player scores</span>
       </div>
       <div style={{display:"flex",flexWrap:"wrap",gap:8}}>

@@ -8,7 +8,8 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
-import DATA from "../config/external-xpts-2026-27.mjs";
+import DATA from "../config/blend-xpts-2026-27.mjs";
+import COPILOT from "../config/external-xpts-2026-27.mjs";
 import {
   buildExternalProjectionModel,
   EXTERNAL_XPTS_GW_FROM,
@@ -31,7 +32,7 @@ const WILSONS = [108, 172, 260];
 const FLETCHERS = [434, 438];
 
 const modelFor = (ids, options = {}) =>
-  buildExternalProjectionModel(ids.map(at), { source: "copilot", currentGw: 1, ...options });
+  buildExternalProjectionModel(ids.map(at), { currentGw: 1, ...options });
 
 test("the export covers every current FPL player across the whole season", () => {
   assert.equal(DATA.rows.length, SNAP.players.length,
@@ -138,7 +139,7 @@ test("the predicted-lineup gate zeroes non-starters, but only inside its own win
   assert.equal(gate.active, true, "twenty published elevens must activate the gate");
   /* Built for the gameweek the gate actually covers. Pinning currentGw to 1 while the snapshot moved to
      GW4 tested the gate against a week it no longer governs. */
-  const model = buildExternalProjectionModel(SNAP.players, { source: "copilot",
+  const model = buildExternalProjectionModel(SNAP.players, {
     currentGw: LINEUP_GATE_APPLIES_FROM, lineupStartingIds: gate.startingIds, lineupGateReport: gate.report,
   });
 
@@ -180,15 +181,14 @@ test("the predicted-lineup gate zeroes non-starters, but only inside its own win
   assert.equal(model.startProbForGw(at(HAALAND), LINEUP_GATE_APPLIES_FROM), 1);
 });
 
-/* THE MEAN OF THREE. Same shape as the Copilot file, so the scorer serves either; each covered week is the
-   mean of the sources that cover it, never padding a missing source with zero. */
-test("the mean-of-three file matches the Copilot file's shape and its parts average to the served figure", async () => {
-  const BLEND = (await import("../config/blend-xpts-2026-27.mjs")).default;
-  assert.equal(BLEND.rows.length, DATA.rows.length, "one row per player, as in the Copilot file");
-  assert.equal(BLEND.gw_from, DATA.gw_from);
+test("the sole xPTS source covers the same players and gameweeks as the base feed", () => {
+  const BLEND = DATA;
+  assert.equal(BLEND.rows.length, COPILOT.rows.length);
+  assert.equal(BLEND.gw_from, COPILOT.gw_from);
+  assert.equal(BLEND.gw_served_to, COPILOT.gw_served_to);
   let checked = 0;
   for (const row of BLEND.rows) {
-    assert.equal(row.xpts.length, DATA.rows[0].xpts.length, `${row.name} stores the full season`);
+    assert.equal(row.xpts.length, COPILOT.rows[0].xpts.length, `${row.name} stores the full season`);
     for (const [gw, parts] of Object.entries(row.parts || {})) {
       const present = parts.filter((v) => v !== null);
       const mean = Math.round((present.reduce((a, b) => a + b, 0) / present.length) * 100) / 100;
@@ -197,10 +197,18 @@ test("the mean-of-three file matches the Copilot file's shape and its parts aver
     }
   }
   assert.ok(checked > 0 || BLEND.sources_used.length === 1, "at least one week is a real mean unless only Copilot was readable");
-  const blendModel = buildExternalProjectionModel([at(HAALAND)], { source: "blend", currentGw: 1 });
-  const copilotModel = buildExternalProjectionModel([at(HAALAND)], { source: "copilot", currentGw: 1 });
-  assert.equal(blendModel.xptsSource, "blend");
-  assert.equal(copilotModel.xptsSource, "copilot");
+});
+
+test("an old source preference cannot change any player or week", () => {
+  const scorer = buildExternalProjectionModel(SNAP.players, { source: "copilot" });
+  assert.equal(scorer.xptsSource, "blend");
+  assert.equal(scorer.externalSource, DATA.source);
+  for (const row of DATA.rows) {
+    const p = at(row.fpl_id);
+    for (let g = EXTERNAL_XPTS_GW_FROM; g <= EXTERNAL_XPTS_GW_TO; g++) {
+      assert.equal(scorer.scoreForGw(p, g), row.xpts[g - EXTERNAL_XPTS_GW_FROM]);
+    }
+  }
 });
 
 test("a team sheet for a gameweek whose deadline has passed stands aside until the next one is out", async () => {

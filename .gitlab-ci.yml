@@ -69,9 +69,6 @@ stages: [prices, team, projections, lineups, check, publish]
   needs: ["Prices, points and injury flags"]
   script:
     - node jobs/external_xpts_pull.mjs
-    # The mean of Sideline Quant, FPL GO and Copilot, built on the Copilot file just written. A source that
-    # cannot be read is left out of the mean; this line never stops the update.
-    - node jobs/blend_xpts_pull.mjs || echo "The mean of three could not be rebuilt this time; the last one stays."
 
 "Predicted line-ups":
   stage: lineups
@@ -80,6 +77,8 @@ stages: [prices, team, projections, lineups, check, publish]
   script:
     - node jobs/scout_lineups_pull.mjs
     - npm run sync:lineups
+    # Capture the forecast comparison with this run's predicted XI.
+    - node jobs/blend_xpts_pull.mjs || echo "The model average could not be rebuilt. Keeping the previous import."
 
 "Check the refreshed data":
   stage: check
