@@ -3,7 +3,7 @@
   "source": "Fantasy Football Scout",
   "source_url": "https://www.fantasyfootballscout.co.uk/team-news",
   "captured": "2026-12-28",
-  "captured_at": "2026-12-28T06:56:12.358Z",
+  "captured_at": "2026-12-28T18:27:01.813Z",
   "official": false,
   "confidence": 0.75,
   "confidence_note": "Named players receive 100% predicted start probability. Every non-named player receives 0% predicted start probability and 0 effective xPTS across the currently available GW1-GW8 window. Raw imported xPTS remains available for audit.",
@@ -625,7 +625,6 @@
         "Ansah": 632
       },
       "out": [
-        "Coyle",
         "Iroegbunam",
         "Matazo",
         "McBurnie",
@@ -635,6 +634,7 @@
       ],
       "chances": null,
       "doubts": [
+        "Coyle 25%",
         "Giles 50%",
         "Mendy 75%"
       ],
@@ -749,8 +749,8 @@
       ],
       "chances": null,
       "doubts": [
-        "Gudmundsson 25%",
-        "Stach 25%"
+        "Gudmundsson 50%",
+        "Stach 50%"
       ],
       "banned": [],
       "source_formation": "3-4-2-1",
@@ -1032,7 +1032,9 @@
       ],
       "chances": null,
       "doubts": [
-        "Nicolás Domínguez 75%"
+        "Muñoz 75%",
+        "Jair 75%",
+        "Schlager 75%"
       ],
       "banned": [],
       "source_formation": "3-4-2-1",
@@ -1146,13 +1148,17 @@
       },
       "out": [
         "Tosin",
+        "Austin",
+        "Dubravka",
         "Savinho",
         "Mudryk",
         "Odobert",
         "Simons"
       ],
       "chances": null,
-      "doubts": [],
+      "doubts": [
+        "Gunter 75%"
+      ],
       "banned": [],
       "source_formation": "4-2-3-1",
       "derived_formation": "4-2-3-1"
