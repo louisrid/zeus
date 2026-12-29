@@ -3,7 +3,7 @@
   "source": "Fantasy Football Scout",
   "source_url": "https://www.fantasyfootballscout.co.uk/team-news",
   "captured": "2026-12-29",
-  "captured_at": "2026-12-29T06:56:20.907Z",
+  "captured_at": "2026-12-29T18:26:53.994Z",
   "official": false,
   "confidence": 0.75,
   "confidence_note": "Named players receive 100% predicted start probability. Every non-named player receives 0% predicted start probability and 0 effective xPTS across the currently available GW1-GW8 window. Raw imported xPTS remains available for audit.",
@@ -29,7 +29,7 @@
       "short": "ARS",
       "fixture": "Fulham (A)",
       "gw": null,
-      "updated": "Mon 28th Dec",
+      "updated": "Tue 29th Dec",
       "formation": "4-2-3-1",
       "rows": [
         [
@@ -51,7 +51,7 @@
           "Madueke"
         ],
         [
-          "Havertz"
+          "Gyökeres"
         ]
       ],
       "ids": {
@@ -65,7 +65,7 @@
         "Madueke": 16,
         "Ødegaard": 15,
         "Eze": 14,
-        "Havertz": 26
+        "Gyökeres": 25
       },
       "out": [
         "Saka"
@@ -81,7 +81,7 @@
       "short": "AVL",
       "fixture": "Liverpool (H)",
       "gw": null,
-      "updated": "Mon 28th Dec",
+      "updated": "Tue 29th Dec",
       "formation": "4-2-3-1",
       "rows": [
         [
@@ -100,7 +100,7 @@
         [
           "Manzambi",
           "McGinn",
-          "Mbaye"
+          "Alysson"
         ],
         [
           "N.Jackson"
@@ -114,7 +114,7 @@
         "Maatsen": 36,
         "Kamara": 47,
         "Barkley": 46,
-        "Mbaye": 631,
+        "Alysson": 52,
         "McGinn": 45,
         "Manzambi": 53,
         "N.Jackson": 166
@@ -139,7 +139,7 @@
       "short": "BOU",
       "fixture": "Crystal Palace (A)",
       "gw": null,
-      "updated": "Mon 28th Dec",
+      "updated": "Tue 29th Dec",
       "formation": "4-2-3-1",
       "rows": [
         [
@@ -152,7 +152,7 @@
           "Smith"
         ],
         [
-          "Scott",
+          "Christie",
           "Adams"
         ],
         [
@@ -171,7 +171,7 @@
         "Silva": 566,
         "Soler": 66,
         "Adams": 73,
-        "Scott": 69,
+        "Christie": 75,
         "Rayan": 67,
         "Kluivert": 70,
         "Tavernier": 68,
@@ -194,7 +194,7 @@
       "short": "BRE",
       "fixture": "Coventry City (A)",
       "gw": null,
-      "updated": "Mon 28th Dec",
+      "updated": "Tue 29th Dec",
       "formation": "4-2-3-1",
       "rows": [
         [
@@ -207,7 +207,7 @@
           "Kayode"
         ],
         [
-          "Yarmoliuk",
+          "M.Sangaré",
           "Janelt"
         ],
         [
@@ -226,7 +226,7 @@
         "Ajer": 87,
         "Lewis-Potter": 86,
         "Janelt": 98,
-        "Yarmoliuk": 102,
+        "M.Sangaré": 565,
         "Anthony": 105,
         "Damsgaard": 96,
         "O.Dango": 95,
@@ -236,6 +236,7 @@
         "Collins",
         "Henry",
         "Hickey",
+        "Jensen",
         "Schuster",
         "Wilson"
       ],
@@ -250,17 +251,17 @@
       "short": "BHA",
       "fixture": "Tottenham Hotspur (A)",
       "gw": null,
-      "updated": "Mon 28th Dec",
+      "updated": "Tue 29th Dec",
       "formation": "4-2-3-1",
       "rows": [
         [
           "Verbruggen"
         ],
         [
-          "Boscagli",
+          "F.Kadıoğlu",
           "Struijk",
           "Vuskovic",
-          "F.Kadıoğlu"
+          "Costinha"
         ],
         [
           "Groß",
@@ -272,21 +273,21 @@
           "Gomez"
         ],
         [
-          "Georginio"
+          "Kostoulas"
         ]
       ],
       "ids": {
         "Verbruggen": 109,
-        "F.Kadıoğlu": 113,
+        "Costinha": 119,
         "Vuskovic": 504,
         "Struijk": 328,
-        "Boscagli": 114,
+        "F.Kadıoğlu": 113,
         "Andrés": 639,
         "Groß": 124,
         "Gomez": 127,
         "Ayari": 129,
         "De Cuyper": 115,
-        "Georginio": 125
+        "Kostoulas": 138
       },
       "out": [
         "Dunk",
@@ -308,7 +309,7 @@
       "short": "CHE",
       "fixture": "Ipswich Town (A)",
       "gw": null,
-      "updated": "Mon 28th Dec",
+      "updated": "Tue 29th Dec",
       "formation": "4-2-3-1",
       "rows": [
         [
@@ -318,7 +319,7 @@
           "Chavarria",
           "Colwill",
           "Acheampong",
-          "Palestra"
+          "Gusto"
         ],
         [
           "Lavia",
@@ -335,7 +336,7 @@
       ],
       "ids": {
         "Martinez": 28,
-        "Palestra": 152,
+        "Gusto": 144,
         "Acheampong": 151,
         "Colwill": 149,
         "Chavarria": 583,
@@ -350,11 +351,12 @@
         "Anselmino",
         "Emegha",
         "Hato",
-        "James"
+        "James",
+        "Palestra"
       ],
       "chances": null,
       "doubts": [
-        "João Pedro 75%"
+        "João Pedro 50%"
       ],
       "banned": [],
       "source_formation": "4-2-3-1",
@@ -365,7 +367,7 @@
       "short": "COV",
       "fixture": "Brentford (H)",
       "gw": null,
-      "updated": "Mon 28th Dec",
+      "updated": "Tue 29th Dec",
       "formation": "3-4-2-1",
       "rows": [
         [
@@ -379,12 +381,12 @@
         [
           "Mfuni",
           "Hamer",
-          "Onyeka",
+          "Grimes",
           "van Ewijk"
         ],
         [
           "Mason-Clark",
-          "Rudoni"
+          "Sakamoto"
         ],
         [
           "Thomas-Asante"
@@ -396,10 +398,10 @@
         "Thomas": 173,
         "Pinnock": 91,
         "van Ewijk": 175,
-        "Onyeka": 104,
+        "Grimes": 184,
         "Hamer": 584,
         "Mfuni": 656,
-        "Rudoni": 183,
+        "Sakamoto": 185,
         "Mason-Clark": 186,
         "Thomas-Asante": 194
       },
@@ -423,7 +425,7 @@
       "short": "CRY",
       "fixture": "Bournemouth (H)",
       "gw": null,
-      "updated": "Mon 28th Dec",
+      "updated": "Tue 29th Dec",
       "formation": "3-4-3",
       "rows": [
         [
@@ -461,16 +463,16 @@
       },
       "out": [
         "Ahanor",
-        "Benítez",
-        "Chilwell",
-        "Doucoure",
         "Mateta",
         "Riad",
         "Ismaila Sarr",
         "Timber"
       ],
       "chances": null,
-      "doubts": [],
+      "doubts": [
+        "Chilwell 25%",
+        "Doucoure 25%"
+      ],
       "banned": [],
       "source_formation": "3-4-3",
       "derived_formation": "3-4-3"
@@ -480,7 +482,7 @@
       "short": "EVE",
       "fixture": "Manchester City (H)",
       "gw": null,
-      "updated": "Mon 28th Dec",
+      "updated": "Tue 29th Dec",
       "formation": "4-2-3-1",
       "rows": [
         [
@@ -533,7 +535,7 @@
       "short": "FUL",
       "fixture": "Arsenal (H)",
       "gw": null,
-      "updated": "Mon 28th Dec",
+      "updated": "Tue 29th Dec",
       "formation": "4-2-3-1",
       "rows": [
         [
@@ -551,7 +553,7 @@
         ],
         [
           "Iwobi",
-          "Larsson",
+          "Cairney",
           "Castagne"
         ],
         [
@@ -567,7 +569,7 @@
         "Berge": 265,
         "Charles": 580,
         "Castagne": 258,
-        "Larsson": 635,
+        "Cairney": 266,
         "Iwobi": 261,
         "Muniz": 271
       },
@@ -588,7 +590,7 @@
       "short": "HUL",
       "fixture": "Leeds United (H)",
       "gw": null,
-      "updated": "Mon 28th Dec",
+      "updated": "Tue 29th Dec",
       "formation": "3-5-2",
       "rows": [
         [
@@ -650,7 +652,7 @@
       "short": "IPS",
       "fixture": "Chelsea (H)",
       "gw": null,
-      "updated": "Mon 28th Dec",
+      "updated": "Tue 29th Dec",
       "formation": "4-2-3-1",
       "rows": [
         [
@@ -672,7 +674,7 @@
           "Fatawu"
         ],
         [
-          "Flemming"
+          "Emersonn"
         ]
       ],
       "ids": {
@@ -686,16 +688,14 @@
         "Fatawu": 315,
         "Florentino": 571,
         "Clarke": 313,
-        "Flemming": 640
+        "Emersonn": 316
       },
       "out": [
         "Furlong",
         "Palacios"
       ],
       "chances": null,
-      "doubts": [
-        "Emersonn 75%"
-      ],
+      "doubts": [],
       "banned": [],
       "source_formation": "4-2-3-1",
       "derived_formation": "4-2-3-1"
@@ -705,7 +705,7 @@
       "short": "LEE",
       "fixture": "Hull City (A)",
       "gw": null,
-      "updated": "Mon 28th Dec",
+      "updated": "Tue 29th Dec",
       "formation": "3-4-2-1",
       "rows": [
         [
@@ -761,16 +761,16 @@
       "short": "LIV",
       "fixture": "Aston Villa (A)",
       "gw": null,
-      "updated": "Mon 28th Dec",
+      "updated": "Tue 29th Dec",
       "formation": "4-2-3-1",
       "rows": [
         [
           "A.Becker"
         ],
         [
-          "Kerkez",
-          "Araujo",
+          "Tsimikas",
           "Jacquet",
+          "Araujo",
           "Szoboszlai"
         ],
         [
@@ -780,7 +780,7 @@
         [
           "Barcola",
           "Wirtz",
-          "Gakpo"
+          "Munoz"
         ],
         [
           "Isak"
@@ -789,12 +789,12 @@
       "ids": {
         "A.Becker": 350,
         "Szoboszlai": 368,
-        "Jacquet": 362,
         "Araujo": 579,
-        "Kerkez": 358,
+        "Jacquet": 362,
+        "Tsimikas": 364,
         "Nyoni": 375,
         "Mac Allister": 372,
-        "Gakpo": 367,
+        "Munoz": 377,
         "Wirtz": 366,
         "Barcola": 627,
         "Isak": 379
@@ -822,17 +822,17 @@
       "short": "MCI",
       "fixture": "Everton (A)",
       "gw": null,
-      "updated": "Mon 28th Dec",
+      "updated": "Tue 29th Dec",
       "formation": "4-2-3-1",
       "rows": [
         [
-          "Donnarumma"
+          "Rulli"
         ],
         [
-          "Gvardiol",
+          "O'Reilly",
           "Rúben",
           "Guéhi",
-          "Khusanov"
+          "Matheus N."
         ],
         [
           "Anderson",
@@ -848,11 +848,11 @@
         ]
       ],
       "ids": {
-        "Donnarumma": 384,
-        "Khusanov": 393,
+        "Rulli": 587,
+        "Matheus N.": 389,
         "Guéhi": 388,
         "Rúben": 390,
-        "Gvardiol": 391,
+        "O'Reilly": 387,
         "Enzo": 155,
         "Anderson": 481,
         "Ndiaye": 237,
@@ -874,7 +874,7 @@
       "short": "MUN",
       "fixture": "Sunderland (H)",
       "gw": null,
-      "updated": "Mon 28th Dec",
+      "updated": "Tue 29th Dec",
       "formation": "4-2-3-1",
       "rows": [
         [
@@ -891,7 +891,7 @@
           "Tielemans"
         ],
         [
-          "Mount",
+          "Dorgu",
           "B.Fernandes",
           "Mbeumo"
         ],
@@ -909,7 +909,7 @@
         "Mainoo": 432,
         "Mbeumo": 427,
         "B.Fernandes": 426,
-        "Mount": 430,
+        "Dorgu": 415,
         "Rashford": 429
       },
       "out": [
@@ -922,7 +922,6 @@
       "doubts": [
         "de Ligt 50%",
         "Dorgu 75%",
-        "Martínez 50%",
         "Matheus Cunha 75%"
       ],
       "banned": [],
@@ -934,7 +933,7 @@
       "short": "NEW",
       "fixture": "Nottingham Forest (H)",
       "gw": null,
-      "updated": "Mon 28th Dec",
+      "updated": "Tue 29th Dec",
       "formation": "4-2-3-1",
       "rows": [
         [
@@ -952,7 +951,7 @@
         ],
         [
           "Barnes",
-          "Willock",
+          "Joelinton",
           "J.Murphy"
         ],
         [
@@ -968,7 +967,7 @@
         "N.Gonzalez": 405,
         "J.Ramsey": 456,
         "J.Murphy": 457,
-        "Willock": 460,
+        "Joelinton": 458,
         "Barnes": 453,
         "Fernandez-Pardo": 634
       },
@@ -989,7 +988,7 @@
       "short": "NFO",
       "fixture": "Newcastle United (A)",
       "gw": null,
-      "updated": "Mon 28th Dec",
+      "updated": "Tue 29th Dec",
       "formation": "3-4-2-1",
       "rows": [
         [
@@ -1046,7 +1045,7 @@
       "short": "SUN",
       "fixture": "Manchester United (A)",
       "gw": null,
-      "updated": "Mon 28th Dec",
+      "updated": "Tue 29th Dec",
       "formation": "3-4-2-1",
       "rows": [
         [
@@ -1093,10 +1092,10 @@
       "chances": null,
       "doubts": [
         "Alderete 25%",
-        "Le Fée 25%",
-        "Meunier 25%",
-        "Mundle 25%",
-        "Rigg 25%"
+        "Le Fée 50%",
+        "Meunier 50%",
+        "Mundle 50%",
+        "Rigg 50%"
       ],
       "banned": [
         "Nilson Angulo"
@@ -1109,7 +1108,7 @@
       "short": "TOT",
       "fixture": "Brighton and Hove Albion (H)",
       "gw": null,
-      "updated": "Mon 28th Dec",
+      "updated": "Tue 29th Dec",
       "formation": "4-2-3-1",
       "rows": [
         [
@@ -1119,7 +1118,7 @@
           "Robertson",
           "Van de Ven",
           "Van Hecke",
-          "Pedro Porro"
+          "Gray"
         ],
         [
           "Bentancur",
@@ -1131,12 +1130,12 @@
           "Kudus"
         ],
         [
-          "Solanke"
+          "Marmoush"
         ]
       ],
       "ids": {
         "Kinsky": 496,
-        "Pedro Porro": 499,
+        "Gray": 522,
         "Van Hecke": 112,
         "Van de Ven": 503,
         "Robertson": 502,
@@ -1145,7 +1144,7 @@
         "Kudus": 512,
         "Bergvall": 520,
         "Tel": 514,
-        "Solanke": 526
+        "Marmoush": 401
       },
       "out": [
         "Tosin",
