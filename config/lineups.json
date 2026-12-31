@@ -2,8 +2,8 @@
   "note": "Predicted line-ups scraped from Fantasy Football Scout. Rows run back to front: goalkeeper, defenders, midfielders, forwards. Rows are grouped by our own position for each player, not by the source's pitch drawing, because the renderer lays out by position.",
   "source": "Fantasy Football Scout",
   "source_url": "https://www.fantasyfootballscout.co.uk/team-news",
-  "captured": "2026-12-30",
-  "captured_at": "2026-12-30T18:26:56.609Z",
+  "captured": "2026-12-31",
+  "captured_at": "2026-12-31T06:56:17.146Z",
   "official": false,
   "confidence": 0.75,
   "confidence_note": "Named players receive 100% predicted start probability. Every non-named player receives 0% predicted start probability and 0 effective xPTS across the currently available GW1-GW8 window. Raw imported xPTS remains available for audit.",
@@ -121,15 +121,14 @@
       },
       "out": [
         "Goretzka",
-        "Mvom Onana",
-        "Lindelof"
+        "Mvom Onana"
       ],
       "chances": null,
       "doubts": [
-        "Alysson Edward 75%"
+        "Lindelof 50%"
       ],
       "banned": [
-        "João Gomes"
+        "Mings"
       ],
       "source_formation": "4-2-3-1",
       "derived_formation": "4-2-3-1"
@@ -182,9 +181,12 @@
         "Tóth"
       ],
       "chances": null,
-      "doubts": [],
+      "doubts": [
+        "Adli 75%",
+        "Hill 75%"
+      ],
       "banned": [
-        "Truffert"
+        "Christie"
       ],
       "source_formation": "4-2-3-1",
       "derived_formation": "4-2-3-1"
@@ -356,7 +358,7 @@
       ],
       "chances": null,
       "doubts": [
-        "João Pedro 50%"
+        "Welbeck 75%"
       ],
       "banned": [],
       "source_formation": "4-2-3-1",
@@ -411,11 +413,9 @@
         "Wright"
       ],
       "chances": null,
-      "doubts": [
-        "Rudoni 75%"
-      ],
+      "doubts": [],
       "banned": [
-        "Yirenkyi"
+        "Onyeka"
       ],
       "source_formation": "3-4-2-1",
       "derived_formation": "3-4-2-1"
@@ -473,7 +473,9 @@
         "Chilwell 25%",
         "Doucoure 25%"
       ],
-      "banned": [],
+      "banned": [
+        "Kamada"
+      ],
       "source_formation": "3-4-3",
       "derived_formation": "3-4-3"
     },
@@ -629,14 +631,14 @@
         "Iroegbunam",
         "Matazo",
         "McBurnie",
+        "Mendy",
         "Morita",
         "Stroud",
         "Targett"
       ],
       "chances": null,
       "doubts": [
-        "Coyle 75%",
-        "Mendy 75%"
+        "Coyle 75%"
       ],
       "banned": [],
       "source_formation": "3-5-2",
@@ -685,12 +687,13 @@
         "Clarke": 313,
         "Emersonn": 316
       },
-      "out": [
-        "Furlong",
-        "Palacios"
-      ],
+      "out": [],
       "chances": null,
-      "doubts": [],
+      "doubts": [
+        "Furlong 50%",
+        "Lukic 25%",
+        "Palacios 50%"
+      ],
       "banned": [],
       "source_formation": "4-2-3-1",
       "derived_formation": "4-2-3-1"
@@ -801,11 +804,10 @@
         "Barcola 75%",
         "Gakpo 75%",
         "Gravenberch 25%",
+        "Víctor Muñoz 75%",
         "van Dijk 50%"
       ],
-      "banned": [
-        "Kerkez"
-      ],
+      "banned": [],
       "source_formation": "4-2-3-1",
       "derived_formation": "4-2-3-1"
     },
@@ -913,10 +915,11 @@
       "chances": null,
       "doubts": [
         "de Ligt 50%",
-        "Dorgu 75%",
         "Matheus Cunha 75%"
       ],
-      "banned": [],
+      "banned": [
+        "Andrey Santos"
+      ],
       "source_formation": "4-2-3-1",
       "derived_formation": "4-2-3-1"
     },
@@ -968,10 +971,10 @@
         "Livramento"
       ],
       "chances": null,
-      "doubts": [
-        "Thiaw 75%"
+      "doubts": [],
+      "banned": [
+        "Burn"
       ],
-      "banned": [],
       "source_formation": "4-2-3-1",
       "derived_formation": "4-2-3-1"
     },
@@ -1019,14 +1022,14 @@
         "Delap": 167
       },
       "out": [
-        "Savona",
-        "Wood"
+        "Savona"
       ],
       "chances": null,
       "doubts": [
+        "Diomande 75%",
         "Muñoz 75%",
-        "Jair 75%",
-        "Schlager 75%"
+        "Ndoye 75%",
+        "Wood 50%"
       ],
       "banned": [],
       "source_formation": "3-4-2-1",
@@ -1084,14 +1087,14 @@
       "chances": null,
       "doubts": [
         "Alderete 25%",
-        "Le Fée 50%",
+        "Juan Riquelme Angulo 75%",
+        "Diarra 25%",
+        "Méthalie 25%",
         "Meunier 50%",
         "Mundle 50%",
         "Rigg 50%"
       ],
-      "banned": [
-        "Nilson Angulo"
-      ],
+      "banned": [],
       "source_formation": "3-4-2-1",
       "derived_formation": "3-4-2-1"
     },
@@ -1149,9 +1152,7 @@
         "Simons"
       ],
       "chances": null,
-      "doubts": [
-        "Gunter 75%"
-      ],
+      "doubts": [],
       "banned": [],
       "source_formation": "4-2-3-1",
       "derived_formation": "4-2-3-1"
