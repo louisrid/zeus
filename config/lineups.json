@@ -2,8 +2,8 @@
   "note": "Predicted line-ups scraped from Fantasy Football Scout. Rows run back to front: goalkeeper, defenders, midfielders, forwards. Rows are grouped by our own position for each player, not by the source's pitch drawing, because the renderer lays out by position.",
   "source": "Fantasy Football Scout",
   "source_url": "https://www.fantasyfootballscout.co.uk/team-news",
-  "captured": "2026-12-31",
-  "captured_at": "2026-12-31T18:27:00.216Z",
+  "captured": "2027-01-01",
+  "captured_at": "2027-01-01T06:56:06.826Z",
   "official": false,
   "confidence": 0.75,
   "confidence_note": "Named players receive 100% predicted start probability. Every non-named player receives 0% predicted start probability and 0 effective xPTS across the currently available GW1-GW8 window. Raw imported xPTS remains available for audit.",
@@ -27,28 +27,28 @@
     {
       "club": "Arsenal",
       "short": "ARS",
-      "fixture": "Fulham (A)",
+      "fixture": "Ipswich Town (H)",
       "gw": null,
-      "updated": "Tue 29th Dec",
+      "updated": "Thu 31st Dec",
       "formation": "4-2-3-1",
       "rows": [
         [
           "Raya"
         ],
         [
-          "Hincapie",
+          "Calafiori",
           "Gabriel",
           "Konsa",
-          "J.Timber"
+          "White"
         ],
         [
-          "Bruno G.",
+          "Lewis-Skelly",
           "Rice"
         ],
         [
           "Eze",
           "Ødegaard",
-          "Madueke"
+          "Dowman"
         ],
         [
           "Gyökeres"
@@ -56,13 +56,13 @@
       ],
       "ids": {
         "Raya": 1,
-        "J.Timber": 5,
+        "White": 10,
         "Konsa": 31,
         "Gabriel": 4,
-        "Hincapie": 9,
+        "Calafiori": 8,
         "Rice": 13,
-        "Bruno G.": 452,
-        "Madueke": 16,
+        "Lewis-Skelly": 7,
+        "Dowman": 20,
         "Ødegaard": 15,
         "Eze": 14,
         "Gyökeres": 25
@@ -79,9 +79,9 @@
     {
       "club": "Aston Villa",
       "short": "AVL",
-      "fixture": "Liverpool (H)",
+      "fixture": "Bournemouth (A)",
       "gw": null,
-      "updated": "Tue 29th Dec",
+      "updated": "Thu 31st Dec",
       "formation": "4-2-3-1",
       "rows": [
         [
@@ -94,7 +94,7 @@
           "Cash"
         ],
         [
-          "Barkley",
+          "Gomes",
           "Kamara"
         ],
         [
@@ -113,7 +113,7 @@
         "Pau": 34,
         "Maatsen": 36,
         "Kamara": 47,
-        "Barkley": 46,
+        "Gomes": 54,
         "Alysson": 52,
         "McGinn": 45,
         "Manzambi": 53,
@@ -136,22 +136,22 @@
     {
       "club": "Bournemouth",
       "short": "BOU",
-      "fixture": "Crystal Palace (A)",
+      "fixture": "Aston Villa (H)",
       "gw": null,
-      "updated": "Tue 29th Dec",
+      "updated": "Thu 31st Dec",
       "formation": "4-2-3-1",
       "rows": [
         [
           "Petrović"
         ],
         [
-          "Soler",
+          "Truffert",
           "Silva",
           "Hill",
           "Smith"
         ],
         [
-          "Christie",
+          "Scott",
           "Adams"
         ],
         [
@@ -168,9 +168,9 @@
         "Smith": 64,
         "Hill": 60,
         "Silva": 566,
-        "Soler": 66,
+        "Truffert": 61,
         "Adams": 73,
-        "Christie": 75,
+        "Scott": 69,
         "Rayan": 67,
         "Kluivert": 70,
         "Tavernier": 68,
@@ -195,9 +195,9 @@
     {
       "club": "Brentford",
       "short": "BRE",
-      "fixture": "Coventry City (A)",
+      "fixture": "Crystal Palace (H)",
       "gw": null,
-      "updated": "Tue 29th Dec",
+      "updated": "Thu 31st Dec",
       "formation": "4-2-3-1",
       "rows": [
         [
@@ -252,19 +252,19 @@
     {
       "club": "Brighton and Hove Albion",
       "short": "BHA",
-      "fixture": "Tottenham Hotspur (A)",
+      "fixture": "Manchester United (H)",
       "gw": null,
-      "updated": "Tue 29th Dec",
+      "updated": "Thu 31st Dec",
       "formation": "4-2-3-1",
       "rows": [
         [
           "Verbruggen"
         ],
         [
-          "F.Kadıoğlu",
+          "Boscagli",
           "Struijk",
           "Vuskovic",
-          "Costinha"
+          "F.Kadıoğlu"
         ],
         [
           "Groß",
@@ -281,10 +281,10 @@
       ],
       "ids": {
         "Verbruggen": 109,
-        "Costinha": 119,
+        "F.Kadıoğlu": 113,
         "Vuskovic": 504,
         "Struijk": 328,
-        "F.Kadıoğlu": 113,
+        "Boscagli": 114,
         "Andrés": 639,
         "Groß": 124,
         "Gomez": 127,
@@ -310,9 +310,9 @@
     {
       "club": "Chelsea",
       "short": "CHE",
-      "fixture": "Ipswich Town (A)",
+      "fixture": "Newcastle United (H)",
       "gw": null,
-      "updated": "Tue 29th Dec",
+      "updated": "Thu 31st Dec",
       "formation": "4-2-3-1",
       "rows": [
         [
@@ -334,7 +334,7 @@
           "Palmer"
         ],
         [
-          "Welbeck"
+          "João Pedro"
         ]
       ],
       "ids": {
@@ -348,7 +348,7 @@
         "Palmer": 154,
         "Rogers": 40,
         "Neto": 156,
-        "Welbeck": 136
+        "João Pedro": 165
       },
       "out": [
         "Anselmino",
@@ -368,9 +368,9 @@
     {
       "club": "Coventry City",
       "short": "COV",
-      "fixture": "Brentford (H)",
+      "fixture": "Liverpool (A)",
       "gw": null,
-      "updated": "Tue 29th Dec",
+      "updated": "Thu 31st Dec",
       "formation": "3-4-2-1",
       "rows": [
         [
@@ -384,15 +384,15 @@
         [
           "Mfuni",
           "Hamer",
-          "Grimes",
+          "Torp",
           "van Ewijk"
         ],
         [
           "Mason-Clark",
-          "Sakamoto"
+          "Yirenkyi"
         ],
         [
-          "Thomas-Asante"
+          "Cherif"
         ]
       ],
       "ids": {
@@ -401,12 +401,12 @@
         "Thomas": 173,
         "Pinnock": 91,
         "van Ewijk": 175,
-        "Grimes": 184,
+        "Torp": 188,
         "Hamer": 584,
         "Mfuni": 656,
-        "Sakamoto": 185,
+        "Yirenkyi": 575,
         "Mason-Clark": 186,
-        "Thomas-Asante": 194
+        "Cherif": 599
       },
       "out": [
         "Awoniyi",
@@ -424,9 +424,9 @@
     {
       "club": "Crystal Palace",
       "short": "CRY",
-      "fixture": "Bournemouth (H)",
+      "fixture": "Brentford (A)",
       "gw": null,
-      "updated": "Tue 29th Dec",
+      "updated": "Thu 31st Dec",
       "formation": "3-4-3",
       "rows": [
         [
@@ -439,7 +439,7 @@
         ],
         [
           "Mitchell",
-          "Kamada",
+          "Hughes",
           "Wharton",
           "Khalaili"
         ],
@@ -456,7 +456,7 @@
         "Canvot": 203,
         "Khalaili": 588,
         "Wharton": 210,
-        "Kamada": 214,
+        "Hughes": 212,
         "Mitchell": 204,
         "Osorio": 647,
         "Strand Larsen": 222,
@@ -483,9 +483,9 @@
     {
       "club": "Everton",
       "short": "EVE",
-      "fixture": "Manchester City (H)",
+      "fixture": "Leeds United (A)",
       "gw": null,
-      "updated": "Tue 29th Dec",
+      "updated": "Thu 31st Dec",
       "formation": "4-2-3-1",
       "rows": [
         [
@@ -504,10 +504,10 @@
         [
           "George",
           "Dewsbury-Hall",
-          "Röhl"
+          "Alcaraz"
         ],
         [
-          "Barry"
+          "Johnson"
         ]
       ],
       "ids": {
@@ -518,10 +518,10 @@
         "Mykolenko": 233,
         "Armstrong": 244,
         "Garner": 239,
-        "Röhl": 246,
+        "Alcaraz": 243,
         "Dewsbury-Hall": 236,
         "George": 242,
-        "Barry": 249
+        "Johnson": 209
       },
       "out": [
         "Norgaard"
@@ -535,9 +535,9 @@
     {
       "club": "Fulham",
       "short": "FUL",
-      "fixture": "Arsenal (H)",
+      "fixture": "Nottingham Forest (A)",
       "gw": null,
-      "updated": "Tue 29th Dec",
+      "updated": "Thu 31st Dec",
       "formation": "4-2-3-1",
       "rows": [
         [
@@ -555,7 +555,7 @@
         ],
         [
           "Iwobi",
-          "Cairney",
+          "Larsson",
           "Castagne"
         ],
         [
@@ -571,7 +571,7 @@
         "Berge": 265,
         "Charles": 580,
         "Castagne": 258,
-        "Cairney": 266,
+        "Larsson": 635,
         "Iwobi": 261,
         "Muniz": 271
       },
@@ -590,42 +590,42 @@
     {
       "club": "Hull City",
       "short": "HUL",
-      "fixture": "Leeds United (H)",
+      "fixture": "Sunderland (A)",
       "gw": null,
-      "updated": "Tue 29th Dec",
-      "formation": "3-5-2",
+      "updated": "Thu 31st Dec",
+      "formation": "4-3-3",
       "rows": [
         [
           "Tzolakis"
         ],
         [
-          "Herrington",
+          "Norton-Cuffy",
           "Egan",
-          "Ajayi"
+          "Ajayi",
+          "Coyle"
         ],
         [
-          "Thomas",
-          "Hjertø-Dahl",
           "Slater",
-          "Crooks",
-          "McNair"
+          "Gourna-Douath",
+          "Crooks"
         ],
         [
           "Cho",
+          "Ansah",
           "Belloumi"
         ]
       ],
       "ids": {
         "Tzolakis": 572,
+        "Coyle": 280,
         "Ajayi": 279,
         "Egan": 277,
-        "Herrington": 585,
-        "McNair": 285,
+        "Norton-Cuffy": 638,
         "Crooks": 289,
+        "Gourna-Douath": 589,
         "Slater": 290,
-        "Hjertø-Dahl": 574,
-        "Thomas": 642,
         "Belloumi": 286,
+        "Ansah": 632,
         "Cho": 617
       },
       "out": [
@@ -642,33 +642,33 @@
         "Coyle 75%"
       ],
       "banned": [],
-      "source_formation": "3-5-2",
-      "derived_formation": "3-5-2"
+      "source_formation": "4-3-3",
+      "derived_formation": "4-3-3"
     },
     {
       "club": "Ipswich Town",
       "short": "IPS",
-      "fixture": "Chelsea (H)",
+      "fixture": "Arsenal (A)",
       "gw": null,
-      "updated": "Tue 29th Dec",
-      "formation": "4-2-3-1",
+      "updated": "Thu 31st Dec",
+      "formation": "3-4-2-1",
       "rows": [
         [
           "Walton"
         ],
         [
-          "Davis",
-          "O'Shea",
+          "Greaves",
           "Diop",
+          "O'Shea"
+        ],
+        [
+          "Davis",
+          "Florentino",
+          "Matusiwa",
           "Ouattara"
         ],
         [
-          "Lukić",
-          "Matusiwa"
-        ],
-        [
-          "Clarke",
-          "Florentino",
+          "Enciso",
           "Fatawu"
         ],
         [
@@ -677,15 +677,15 @@
       ],
       "ids": {
         "Walton": 300,
-        "Ouattara": 592,
-        "Diop": 259,
         "O'Shea": 304,
-        "Davis": 305,
+        "Diop": 259,
+        "Greaves": 306,
+        "Ouattara": 592,
         "Matusiwa": 310,
-        "Lukić": 267,
-        "Fatawu": 315,
         "Florentino": 571,
-        "Clarke": 313,
+        "Davis": 305,
+        "Fatawu": 315,
+        "Enciso": 591,
         "Emersonn": 316
       },
       "out": [],
@@ -696,15 +696,15 @@
         "Palacios 50%"
       ],
       "banned": [],
-      "source_formation": "4-2-3-1",
-      "derived_formation": "4-2-3-1"
+      "source_formation": "3-4-2-1",
+      "derived_formation": "3-4-2-1"
     },
     {
       "club": "Leeds United",
       "short": "LEE",
-      "fixture": "Hull City (A)",
+      "fixture": "Everton (H)",
       "gw": null,
-      "updated": "Tue 29th Dec",
+      "updated": "Thu 31st Dec",
       "formation": "3-4-2-1",
       "rows": [
         [
@@ -722,7 +722,7 @@
           "Bogle"
         ],
         [
-          "Okafor",
+          "Wilson",
           "Longstaff"
         ],
         [
@@ -739,7 +739,7 @@
         "Tanaka": 345,
         "Gudmundsson": 331,
         "Longstaff": 339,
-        "Okafor": 336,
+        "Wilson": 260,
         "Calvert-Lewin": 346
       },
       "out": [
@@ -755,26 +755,26 @@
     {
       "club": "Liverpool",
       "short": "LIV",
-      "fixture": "Aston Villa (A)",
+      "fixture": "Coventry City (H)",
       "gw": null,
-      "updated": "Tue 29th Dec",
+      "updated": "Thu 31st Dec",
       "formation": "4-2-3-1",
       "rows": [
         [
           "A.Becker"
         ],
         [
-          "Tsimikas",
+          "Kerkez",
           "Jacquet",
-          "Araujo",
-          "Szoboszlai"
+          "Gomez",
+          "Araujo"
         ],
         [
           "Mac Allister",
-          "Nyoni"
+          "Szoboszlai"
         ],
         [
-          "Barcola",
+          "Ngumoha",
           "Wirtz",
           "Munoz"
         ],
@@ -784,15 +784,15 @@
       ],
       "ids": {
         "A.Becker": 350,
-        "Szoboszlai": 368,
         "Araujo": 579,
+        "Gomez": 359,
         "Jacquet": 362,
-        "Tsimikas": 364,
-        "Nyoni": 375,
+        "Kerkez": 358,
+        "Szoboszlai": 368,
         "Mac Allister": 372,
         "Munoz": 377,
         "Wirtz": 366,
-        "Barcola": 627,
+        "Ngumoha": 369,
         "Isak": 379
       },
       "out": [
@@ -815,28 +815,28 @@
     {
       "club": "Manchester City",
       "short": "MCI",
-      "fixture": "Everton (A)",
+      "fixture": "Tottenham Hotspur (H)",
       "gw": null,
-      "updated": "Tue 29th Dec",
+      "updated": "Thu 31st Dec",
       "formation": "4-2-3-1",
       "rows": [
         [
           "Rulli"
         ],
         [
-          "O'Reilly",
+          "Gvardiol",
           "Rúben",
           "Guéhi",
-          "Matheus N."
+          "Khusanov"
         ],
         [
-          "Anderson",
-          "Enzo"
+          "Bouaddi",
+          "Anderson"
         ],
         [
           "Doku",
-          "Cherki",
-          "Ndiaye"
+          "Enzo",
+          "Semenyo"
         ],
         [
           "Haaland"
@@ -844,14 +844,14 @@
       ],
       "ids": {
         "Rulli": 587,
-        "Matheus N.": 389,
+        "Khusanov": 393,
         "Guéhi": 388,
         "Rúben": 390,
-        "O'Reilly": 387,
-        "Enzo": 155,
+        "Gvardiol": 391,
         "Anderson": 481,
-        "Ndiaye": 237,
-        "Cherki": 399,
+        "Bouaddi": 616,
+        "Semenyo": 397,
+        "Enzo": 155,
         "Doku": 400,
         "Haaland": 411
       },
@@ -867,9 +867,9 @@
     {
       "club": "Manchester United",
       "short": "MUN",
-      "fixture": "Sunderland (H)",
+      "fixture": "Brighton and Hove Albion (A)",
       "gw": null,
-      "updated": "Tue 29th Dec",
+      "updated": "Thu 31st Dec",
       "formation": "4-2-3-1",
       "rows": [
         [
@@ -927,9 +927,9 @@
     {
       "club": "Newcastle United",
       "short": "NEW",
-      "fixture": "Nottingham Forest (H)",
+      "fixture": "Chelsea (A)",
       "gw": null,
-      "updated": "Tue 29th Dec",
+      "updated": "Thu 31st Dec",
       "formation": "4-2-3-1",
       "rows": [
         [
@@ -937,7 +937,7 @@
         ],
         [
           "Hall",
-          "Burn",
+          "Botman",
           "Thiaw",
           "L.Miley"
         ],
@@ -958,7 +958,7 @@
         "Horníček": 567,
         "L.Miley": 459,
         "Thiaw": 445,
-        "Burn": 448,
+        "Botman": 447,
         "Hall": 449,
         "N.Gonzalez": 405,
         "J.Ramsey": 456,
@@ -982,9 +982,9 @@
     {
       "club": "Nottingham Forest",
       "short": "NFO",
-      "fixture": "Newcastle United (A)",
+      "fixture": "Fulham (H)",
       "gw": null,
-      "updated": "Tue 29th Dec",
+      "updated": "Thu 31st Dec",
       "formation": "3-4-2-1",
       "rows": [
         [
@@ -992,18 +992,18 @@
         ],
         [
           "Murillo",
-          "Milenković",
-          "Diomande"
+          "Diomande",
+          "Jair Cunha"
         ],
         [
           "Netz",
           "McAtee",
-          "I.Sangaré",
+          "Schlager",
           "N.Williams"
         ],
         [
           "Gibbs-White",
-          "Ndoye"
+          "Igor Jesus"
         ],
         [
           "Delap"
@@ -1011,14 +1011,14 @@
       ],
       "ids": {
         "Sels": 467,
+        "Jair Cunha": 474,
         "Diomande": 581,
-        "Milenković": 471,
         "Murillo": 472,
         "N.Williams": 469,
-        "I.Sangaré": 488,
+        "Schlager": 558,
         "McAtee": 486,
         "Netz": 478,
-        "Ndoye": 483,
+        "Igor Jesus": 491,
         "Gibbs-White": 480,
         "Delap": 167
       },
@@ -1038,9 +1038,9 @@
     {
       "club": "Sunderland",
       "short": "SUN",
-      "fixture": "Manchester United (A)",
+      "fixture": "Hull City (H)",
       "gw": null,
-      "updated": "Tue 29th Dec",
+      "updated": "Thu 31st Dec",
       "formation": "3-4-2-1",
       "rows": [
         [
@@ -1058,8 +1058,8 @@
           "Hume"
         ],
         [
-          "Tutierov",
-          "Diarra"
+          "E.Le Fée",
+          "N.Angulo"
         ],
         [
           "Isidor"
@@ -1074,8 +1074,8 @@
         "Ahoka": 613,
         "Sadiki": 545,
         "Reinildo": 536,
-        "Diarra": 543,
-        "Tutierov": 668,
+        "N.Angulo": 551,
+        "E.Le Fée": 542,
         "Isidor": 553
       },
       "out": [
@@ -1101,19 +1101,19 @@
     {
       "club": "Tottenham Hotspur",
       "short": "TOT",
-      "fixture": "Brighton and Hove Albion (H)",
+      "fixture": "Manchester City (A)",
       "gw": null,
-      "updated": "Tue 29th Dec",
+      "updated": "Thu 31st Dec",
       "formation": "4-2-3-1",
       "rows": [
         [
           "Kinsky"
         ],
         [
-          "Robertson",
+          "Udogie",
           "Van de Ven",
           "Van Hecke",
-          "Gray"
+          "Pedro Porro"
         ],
         [
           "Bentancur",
@@ -1121,25 +1121,25 @@
         ],
         [
           "Tel",
-          "Bergvall",
+          "Maddison",
           "Kudus"
         ],
         [
-          "Marmoush"
+          "Solanke"
         ]
       ],
       "ids": {
         "Kinsky": 496,
-        "Gray": 522,
+        "Pedro Porro": 499,
         "Van Hecke": 112,
         "Van de Ven": 503,
-        "Robertson": 502,
+        "Udogie": 506,
         "Tonali": 455,
         "Bentancur": 516,
         "Kudus": 512,
-        "Bergvall": 520,
+        "Maddison": 515,
         "Tel": 514,
-        "Marmoush": 401
+        "Solanke": 526
       },
       "out": [
         "Tosin",
